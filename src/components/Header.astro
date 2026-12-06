@@ -1,0 +1,91 @@
+---
+import { SITE_TITLE } from '../consts';
+import HeaderLink from './HeaderLink.astro';
+---
+
+<header>
+	<nav>
+		<h2>
+			<a href="/" class="logo-link">
+				<img src="/logo-vitrine.jpeg" alt={SITE_TITLE} height="72" />
+			</a>
+		</h2>
+		<div class="internal-links">
+			<HeaderLink href="/">Início</HeaderLink>
+			<HeaderLink href="/blog">Guias</HeaderLink>
+			<HeaderLink href="/about">Sobre</HeaderLink>
+		</div>
+		<div class="social-links">
+			<a
+				href="https://beacons.ai/vitrinedeofertasbr/ofertas"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="vitrine-cta"
+			>
+				Ver Ofertas
+			</a>
+		</div>
+	</nav>
+</header>
+<style>
+	header {
+		margin: 0;
+		padding: 0 1em;
+		background: white;
+		box-shadow: 0 2px 8px rgba(var(--black), 5%);
+	}
+	h2 {
+		margin: 0;
+		font-size: 1em;
+	}
+	h2 a,
+	h2 a.active {
+		text-decoration: none;
+		padding: 0.4em 0;
+	}
+	.logo-link {
+		display: inline-flex;
+		align-items: center;
+	}
+	.logo-link img {
+		display: block;
+		height: 72px;
+		width: auto;
+		object-fit: contain;
+	}
+	nav {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1em;
+	}
+	nav a {
+		padding: 1em 0.5em;
+		color: var(--black);
+		border-bottom: 4px solid transparent;
+		text-decoration: none;
+	}
+	nav a.active {
+		text-decoration: none;
+		border-bottom-color: var(--accent);
+	}
+	.vitrine-cta {
+		padding: 0.45em 0.9em !important;
+		border-radius: 6px;
+		background: var(--accent);
+		color: #fff !important;
+		font-weight: 600;
+		font-size: 0.9em;
+		border-bottom: none !important;
+	}
+	.social-links,
+	.social-links a {
+		display: flex;
+		align-items: center;
+	}
+	@media (max-width: 720px) {
+		.social-links {
+			display: none;
+		}
+	}
+</style>

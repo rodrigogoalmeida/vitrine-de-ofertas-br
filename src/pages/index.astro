@@ -1,0 +1,262 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main class="home-main">
+			<section class="hero">
+				<span class="badge">Curadoria & Guias de Compra</span>
+				<h1>Vitrine de Ofertas BR</h1>
+				<p class="subtitle">
+					Guias práticos para escolher bem antes de comprar e ofertas selecionadas no
+					Mercado Livre, Amazon, Shopee e TikTok Shop — sem enrolação e com foco em
+					custo-benefício real.
+				</p>
+				<div class="actions">
+					<a
+						href="https://beacons.ai/vitrinedeofertasbr/ofertas"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="btn-primary"
+					>
+						Ver Vitrine de Ofertas
+					</a>
+					<a href="/blog" class="btn-secondary">Ler Guias de Compra</a>
+				</div>
+			</section>
+
+			<section class="highlights">
+				<div class="card">
+					<h2>Comparativos diretos</h2>
+					<p>
+						Diferenças reais entre modelos, armazenamento, compatibilidade e o que vale
+						a pena no dia a dia.
+					</p>
+				</div>
+				<div class="card">
+					<h2>Lojas oficiais e confiáveis</h2>
+					<p>
+						Seleção focada em anúncios oficiais, boas avaliações e condições claras à
+						vista ou parceladas.
+					</p>
+				</div>
+				<div class="card">
+					<h2>Achados do dia</h2>
+					<p>
+						Atualizações rápidas nos Stories e na vitrine para quem quer aproveitar
+						queda de preço na hora.
+					</p>
+				</div>
+			</section>
+
+			<section class="marketplaces-section" aria-labelledby="marketplaces-title">
+				<p id="marketplaces-title" class="marketplaces-label">
+					Curadoria de ofertas, cupons e frete grátis nos principais marketplaces
+				</p>
+
+				<div class="marketplaces-grid">
+					<a
+						href="https://beacons.ai/vitrinedeofertasbr/cupons"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="marketplace-card"
+					>
+						<img src="/images/logos/mercadolivre.jpg" alt="Mercado Livre" loading="lazy" />
+						<span>Cupons &amp; Frete Grátis</span>
+					</a>
+
+					<a
+						href="https://beacons.ai/vitrinedeofertasbr/cupons"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="marketplace-card"
+					>
+						<img src="/images/logos/amazon.jpg" alt="Amazon" loading="lazy" />
+						<span>Ofertas &amp; Prime</span>
+					</a>
+
+					<a
+						href="https://beacons.ai/vitrinedeofertasbr/cupons"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="marketplace-card"
+					>
+						<img src="/images/logos/shopee.jpg" alt="Shopee" loading="lazy" />
+						<span>Cupons &amp; Achados</span>
+					</a>
+
+					<a
+						href="https://beacons.ai/vitrinedeofertasbr/cupons"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="marketplace-card"
+					>
+						<img src="/images/logos/tiktokshop.jpg" alt="TikTok Shop" loading="lazy" />
+						<span>Descontos Relâmpago</span>
+					</a>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.home-main {
+		max-width: 960px;
+		margin: 0 auto;
+		padding: 3rem 1.25rem 4rem;
+	}
+	.hero {
+		text-align: center;
+		padding: 2rem 1rem 3rem;
+	}
+	.badge {
+		display: inline-block;
+		background: #eef4ff;
+		color: var(--accent);
+		font-weight: 600;
+		font-size: 0.85rem;
+		padding: 0.35rem 0.8rem;
+		border-radius: 999px;
+		margin-bottom: 1rem;
+	}
+	h1 {
+		font-size: clamp(2rem, 4vw, 3rem);
+		line-height: 1.15;
+		margin: 0 0 1rem;
+	}
+	.subtitle {
+		max-width: 680px;
+		margin: 0 auto 2rem;
+		font-size: 1.08rem;
+		line-height: 1.65;
+		color: #444;
+	}
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.9rem;
+	}
+	.btn-primary,
+	.btn-secondary {
+		display: inline-block;
+		padding: 0.8rem 1.4rem;
+		border-radius: 8px;
+		font-weight: 600;
+		text-decoration: none;
+		transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease,
+			transform 0.2s ease;
+	}
+	.btn-primary {
+		background: var(--accent);
+		color: #fff;
+	}
+	.btn-primary:hover {
+		background: var(--accent-orange);
+		color: #fff;
+		transform: translateY(-1px);
+	}
+	.btn-secondary {
+		border: 1px solid #d0d7de;
+		color: rgb(var(--black));
+		background: #fff;
+	}
+	.btn-secondary:hover {
+		border-color: var(--accent-orange);
+		color: var(--accent-orange-dark);
+		transform: translateY(-1px);
+	}
+	.highlights {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 1.25rem;
+		margin-top: 1.5rem;
+	}
+	.card {
+		background: #fff;
+		border: 1px solid #e5e7eb;
+		border-radius: 12px;
+		padding: 1.4rem;
+		transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+	}
+	.card:hover {
+		border-color: var(--accent-orange);
+		box-shadow: 0 8px 20px rgba(249, 115, 22, 0.08);
+		transform: translateY(-2px);
+	}
+	.card h2 {
+		font-size: 1.15rem;
+		margin: 0 0 0.5rem;
+	}
+	.card p {
+		margin: 0;
+		font-size: 0.95rem;
+		line-height: 1.55;
+		color: #4b5563;
+	}
+	.marketplaces-section {
+		margin-top: 2.75rem;
+		text-align: center;
+	}
+	.marketplaces-label {
+		font-size: 0.92rem;
+		font-weight: 600;
+		color: rgb(var(--gray));
+		margin: 0 0 1.1rem;
+	}
+	.marketplaces-grid {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 1rem;
+	}
+	.marketplace-card {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 0.55rem;
+		padding: 1.15rem 0.9rem;
+		background: #ffffff;
+		border: 1px solid #e5e7eb;
+		border-radius: 12px;
+		text-decoration: none;
+		transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+	}
+	.marketplace-card img {
+		height: 36px;
+		width: auto;
+		max-width: 130px;
+		object-fit: contain;
+		border-radius: 0;
+	}
+	.marketplace-card span {
+		font-size: 0.8rem;
+		font-weight: 600;
+		color: rgb(var(--gray-dark));
+		transition: color 0.2s ease;
+	}
+	.marketplace-card:hover {
+		border-color: var(--accent-orange);
+		box-shadow: 0 8px 20px rgba(249, 115, 22, 0.1);
+		transform: translateY(-2px);
+	}
+	.marketplace-card:hover span {
+		color: var(--accent-orange-dark);
+	}
+	@media (max-width: 768px) {
+		.marketplaces-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+</style>
