@@ -4,12 +4,12 @@ description: "Descubra qual o melhor aparelho para transformar sua TV comum ou S
 date: "2026-12-10"
 category: "Guias de Compra"
 tags: ["Smart TV", "Fire TV Stick", "Roku Express", "TV Box", "Streaming", "Guia de Compra"]
-image: "/images/capa-tv-smart-2026.jpg"
+image: "/images/guia_como_transformar_tv_antiga_em_smart/capa-tv-smart-2026.jpg"
 ---
 
 # Como Transformar TV Antiga em Smart: Fire TV Stick, Roku ou TV Box?
 
-![Sala moderna com TV exibindo aplicativos de streaming e dispositivos conectados](/images/capa-tv-smart-2026.jpg)
+![Sala moderna com TV exibindo aplicativos de streaming e dispositivos conectados](/images/guia_como_transformar_tv_antiga_em_smart/capa-tv-smart-2026.jpg)
 
 Se você tem uma TV de tela plana que ainda funciona perfeitamente, mas não tem acesso à internet — ou até é uma Smart TV mais antiga cujo sistema ficou lento e parou de atualizar aplicativos como Netflix, YouTube, Prime Video e Disney+ —, **não precisa gastar milhares de reais comprando uma televisão nova**.
 
@@ -36,7 +36,7 @@ Hoje, o mercado brasileiro se divide entre três grandes opções confiáveis e 
 
 ### 1. Amazon Fire TV Stick (Melhor Custo-Benefício e Alexa Integrada)
 
-![Amazon Fire TV Stick com controle remoto por voz](/images/fire-tv-stick.jpg)
+![Amazon Fire TV Stick com controle remoto por voz](/images/guia_como_transformar_tv_antiga_em_smart/fire-tv-stick.jpg)
 
 O **Fire TV Stick** é o campeão absoluto de vendas no Brasil — e não é por acaso. Ele tem o formato de um pen drive grande que fica escondido atrás da TV e vem com um controle remoto super prático com botão dedicado para a **Alexa**.
 
@@ -52,7 +52,7 @@ O **Fire TV Stick** é o campeão absoluto de vendas no Brasil — e não é por
 
 ### 2. Roku Express / Roku Streaming Stick (O Mais Simples e Intuitivo)
 
-![Roku Express com controle remoto](/images/roku-express.jpg)
+![Roku Express com controle remoto](/images/guia_como_transformar_tv_antiga_em_smart/roku-express.jpg)
 
 Se o aparelho for para alguém que não tem tanta intimidade com tecnologia (como pais ou avós) ou para quem quer uma interface limpa sem poluição visual, o **Roku** é imbatível.
 
@@ -68,7 +68,7 @@ Se o aparelho for para alguém que não tem tanta intimidade com tecnologia (com
 
 ### 3. Xiaomi TV Box S / TV Stick (Para Quem Quer Sistema Android / Google TV)
 
-![Xiaomi TV Box S com controle remoto Google TV](/images/xiaomi-tv-box.jpg)
+![Xiaomi TV Box S com controle remoto Google TV](/images/guia_como_transformar_tv_antiga_em_smart/xiaomi-tv-box.jpg)
 
 Para usuários que gostam da liberdade do ecossistema **Google TV / Android TV**, com Chromecast embutido para espelhar a tela do celular Android com um toque e acesso amplo à Google Play Store, a linha da **Xiaomi** é a referência mais segura.
 
@@ -93,7 +93,7 @@ Para usuários que gostam da liberdade do ecossistema **Google TV / Android TV**
 
 ## 4. Opção Econômica: Vale a pena pegar uma TV Box baratinha?
 
-![TV Box de entrada com portas USB, HDMI e controle remoto](/images/tv-box-entrada.jpg)
+![TV Box de entrada com portas USB, HDMI e controle remoto](/images/guia_como_transformar_tv_antiga_em_smart/tv-box-entrada.jpg)
 
 Se a ideia é gastar o mínimo possível — por exemplo, para colocar na TV do quarto, da cozinha ou da casa de campo —, existem **TV Box de entrada** muito mais baratas que os sticks tradicionais.
 
