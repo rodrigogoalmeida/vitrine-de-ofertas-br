@@ -117,7 +117,6 @@ Elas dão conta do recado para o básico do dia a dia (como **YouTube, Pluto TV,
 
 Independentemente da escolha, qualquer uma dessas opções vai dar uma vida nova à sua televisão por uma fração do preço de uma Smart TV nova.
 
----
 
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr)**.
 >
