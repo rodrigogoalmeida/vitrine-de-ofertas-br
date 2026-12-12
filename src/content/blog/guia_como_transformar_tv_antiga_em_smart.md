@@ -102,7 +102,16 @@ Elas dão conta do recado para o básico do dia a dia (como **YouTube, Pluto TV,
 - **O ponto positivo:** Preço bem baixo, entrada USB para pen drive e saída AV/HDMI (funciona até em TVs bem antigas, inclusive de tubo com cabo adaptador).
 - **O que ficar de olho:** Modelos muito básicos geralmente não têm certificação oficial da Netflix/Prime Video em Full HD/4K (rodando em resolução padrão) e têm menos memória RAM — então funcionam bem se você não encher o aparelho de aplicativos pesados.
 
-👉 **[Ver opção de TV Box de entrada bem avaliada](https://meli.la/2wXH2KT)**
+
+Segue abaixo duas opções bem avaliadas para escolher conforme o formato da sua TV:
+
+- **Opção 1 — Formato Stick (escondido atrás da TV, ideal para TV na parede):** Compacto como um pen drive, vai direto na entrada HDMI sem ocupar espaço no rack e já conta com mais de 10 mil vendas no Mercado Livre. *(Ideal para YouTube, Prime Video, Globoplay, HBO Max e espelhamento).*
+  👉 **[Ver TV Stick Android de entrada bem avaliado](https://meli.la/22SBpVw)**
+
+- **Opção 2 — Formato TV Box (caixinha tradicional com portas USB):** Fica apoiado no rack e oferece entradas USB físicas para conectar pen drive, teclado/mouse ou adaptadores para TVs mais antigas.
+  👉 **[Ver Smart TV Box Android com USB bem avaliada](https://meli.la/2wXH2KT)**
+
+
 
 > **Dica rápida:** Se o seu foco principal é assistir **Netflix, Prime Video, Disney+ ou Globoplay em alta definição sem travar**, vale investir um pouco mais nos sticks oficiais (Fire TV Stick, Roku ou Xiaomi). Já se o foco é **preço baixo para uso básico e USB**, a TV Box de entrada resolve sem pesar no bolso.
 
