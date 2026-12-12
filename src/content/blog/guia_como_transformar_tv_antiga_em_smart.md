@@ -1,11 +1,11 @@
 ---
-title: "Como Transformar TV Antiga em Smart em 2026: Fire TV Stick, Roku ou TV Box?"
-description: "Descubra qual o melhor aparelho para transformar sua TV comum ou Smart antiga em uma central de streaming rápida com Netflix, YouTube, Prime Video e IPTV sem travar."
-date: "2026-12-10"
-category: "Guias de Compra"
-tags: ["Smart TV", "Fire TV Stick", "Roku Express", "TV Box", "Streaming", "Guia de Compra"]
-image: "/images/guia_como_transformar_tv_antiga_em_smart/capa-tv-smart-2026.jpg"
+title: 'Como Transformar TV Antiga em Smart em 2026: Fire TV Stick, Roku ou TV Box?'
+description: 'Descubra qual o melhor aparelho para transformar sua TV comum ou Smart antiga em uma central de streaming rápida com Netflix, YouTube, Prime Video e IPTV sem travar.'
+pubDate: 'Dec 11 2026'
+heroImage: '../../assets/capa-tv-smart-2026.jpg'
 ---
+
+Se você tem uma TV de tela plana que ainda funciona perfeitamente, mas não tem acesso à internet — ou até é uma Smart TV mais antiga cujo sistema ficou lento e parou de atualizar aplicativos como Netflix, YouTube, Prime Video e Disney+ —, **não precisa gastar milhares de reais comprando uma televisão nova**.
 
 # Como Transformar TV Antiga em Smart: Fire TV Stick, Roku ou TV Box?
 
