@@ -23,16 +23,16 @@ Para resolver isso de vez, montamos este **Top 10 organizado por faixa de preço
 
 | Faixa de Preço | Modelo | Destaque Principal | Bateria Total | Ideal Para |
 | :--- | :--- | :--- | :--- | :--- |
-| **Até R$ 160** | **QCY T13 ANC** | ANC real + App com equalizador | Até 30h | Melhor barato de entrada |
-| **Até R$ 220** | **Redmi Buds 5 / 6 Play** | Conexão estável + leveza | Até 38h–40h | Uso diário e academia |
-| **Até R$ 230** | **Anker Soundcore P20i** | Graves potentes + IPX5 | Até 30h | Quem gosta de graves fortes |
-| **R$ 380 – R$ 490** | **Huawei FreeBuds 6i** | ANC dinâmico + chamadas nítidas | Até 35h | Equilíbrio trabalho e lazer |
-| **R$ 450 – R$ 560** | **Anker Liberty 4 NC** | Cancelamento de ruído agressivo + LDAC | Até 50h | Custo-benefício intermediário |
-| **R$ 650 – R$ 799** | **JBL Live Beam 3** | Bateria gigante + estojo com tela | Até 48h | Quem odeia carregar fone |
-| **R$ 1.099** | **Samsung Galaxy Buds 4** | Áudio Hi-Fi + Galaxy AI | Geração atual | Quem tem **Samsung recente** |
-| **R$ 1.350 – R$ 1.850** | **Huawei FreeBuds Pro 5** | Melhor microfone no vento + IP57 | Até 38h | Reuniões na rua e treino pesado |
-| **R$ 1.350 – R$ 1.650** | **JBL Tour Pro 3** | Estojo transmissor + driver duplo | Até 44h | Graves + ligar na TV/avião |
-| **R$ 1.390 – R$ 1.690** | **Sony WF-1000XM5** | Rei absoluto do silêncio + LDAC | Até 24h | Silêncio máximo e estúdio |
+| **Até R$ 160** | **QCY T13 ANC** | ANC real + App com equalizador | Até 30h | ANC de entrada + EQ via app + 4 mics ENC |
+| **Até R$ 220** | **Redmi Buds 5 / 6 Play** | Conexão estável + leveza | Até 38h–40h | ANC até 46 dB (Buds 5) + pareamento rápido |
+| **Até R$ 230** | **Anker Soundcore P20i** | Graves potentes + IPX5 | Até 30h | Drivers 10 mm + BassUp no app + IPX5 |
+| **R$ 380 – R$ 490** | **Huawei FreeBuds 6i** | ANC dinâmico + chamadas nítidas | Até 35h | ANC dinâmico inteligente + carga rápida 10 min |
+| **R$ 450 – R$ 560** | **Anker Liberty 4 NC** | Cancelamento de ruído agressivo + LDAC | Até 50h | ANC adaptativo forte + LDAC + recarga sem fio |
+| **R$ 650 – R$ 799** | **JBL Live Beam 3** | Bateria gigante + estojo com tela | Até 48h | Estojo smart touch + LDAC + 12h direto no fone |
+| **R$ 1.099** | **Samsung Galaxy Buds 4** | Áudio Hi-Fi + Galaxy AI | Geração atual | Codec Samsung Hi-Fi + Galaxy AI (One UI nova) |
+| **R$ 1.350 – R$ 1.850** | **Huawei FreeBuds Pro 5** | Melhor microfone no vento + IP57 | Até 38h | Condução óssea em chamadas + driver duplo + IP57 |
+| **R$ 1.350 – R$ 1.650** | **JBL Tour Pro 3** | Estojo transmissor + driver duplo | Até 44h | Estojo transmissor P2/USB-C + driver híbrido + LDAC |
+| **R$ 1.390 – R$ 1.690** | **Sony WF-1000XM5** | Rei absoluto do silêncio + LDAC | Até 24h | ANC duplo dedicado + espumas acústicas + LDAC |
 
 ---
 
