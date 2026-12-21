@@ -66,7 +66,7 @@ A **Mondial Family AFN-40-BI** é uma das air fryers mais conhecidas do país. S
 - **Ponto de atenção:** Controles analógicos e sem visor. É o básico bem feito, sem recursos extras.
 - **Para quem é:** Casal ou família pequena que quer uma air fryer simples, barata e fácil de repor peça e assistência.
 
-👉 **Ver preço da Mondial AFN-40-BI:** Amazon [**110V**](https://www.amazon.com.br/dp/B093MK3Z12?tag=vitrinede0bfc-20) · [**220V**](https://www.amazon.com.br/dp/B093M9941C?tag=vitrinede0bfc-20) · [**Mercado Livre**](https://meli.la/1A6DGBi)
+👉 **Ver preço da Mondial AFN-40-BI:** [**Amazon (escolha a voltagem na página)**](https://www.amazon.com.br/dp/B093MK3Z12?tag=vitrinede0bfc-20) · [**Mercado Livre**](https://meli.la/1A6DGBi)
 
 
 ### 3. Midea Widemax Cyclone 4,5 L — O Truque do Cesto Largo
@@ -111,7 +111,7 @@ Se a ideia é comprar uma vez e usar por anos, a **Philips Walita NA130** é a e
 - **Ponto de atenção:** Não tem visor nem painel touch. Você paga pela construção e pela garantia, não por tela.
 - **Para quem é:** Família de 3 a 4 pessoas que usa air fryer praticamente todo dia.
 
-👉 **Ver preço da Philips Walita NA130:** Amazon [**110V**](https://www.amazon.com.br/dp/B0D98VK8PP?tag=vitrinede0bfc-20) · [**220V**](https://www.amazon.com.br/dp/B0D98VXWXB?tag=vitrinede0bfc-20) · [**Mercado Livre (NA130/00)**](https://meli.la/2nqCVp9)
+👉 **Ver preço da Philips Walita NA130:** [**Amazon (escolha a voltagem na página)**](https://www.amazon.com.br/dp/B0D98VK8PP?tag=vitrinede0bfc-20) · [**Mercado Livre (NA130/00)**](https://meli.la/2nqCVp9)
 
 
 ### 6. Philips Walita Série 2000 XL NA230 6,2 L — Visor Iluminado e Touch
@@ -124,7 +124,7 @@ A **NA230** pega a base da NA130 e adiciona o recurso que mais faz diferença no
 - **Ponto de atenção:** Ocupa mais bancada que modelos de 4 litros e custa mais que as versões analógicas.
 - **Para quem é:** Quem abre a gaveta toda hora para espiar — e quer parar de perder calor fazendo isso.
 
-👉 **Ver preço da Philips Walita NA230:** Amazon [**110V**](https://www.amazon.com.br/dp/B0D98VWP2V?tag=vitrinede0bfc-20) · [**220V**](https://www.amazon.com.br/dp/B0D98WR6YM?tag=vitrinede0bfc-20) · [**Mercado Livre (NA230/00)**](https://meli.la/2PueME5)
+👉 **Ver preço da Philips Walita NA230:** [**Amazon (escolha a voltagem na página)**](https://www.amazon.com.br/dp/B0D98VWP2V?tag=vitrinede0bfc-20) · [**Mercado Livre (NA230/00)**](https://meli.la/2PueME5)
 
 
 ### 7. Mondial Mega Family AFN-80-BI 8 L — O Maior Cesto Tradicional
@@ -137,7 +137,7 @@ Para família grande que não quer formato forno, a **Mondial Mega Family AFN-80
 - **Ponto de atenção:** Corpo volumoso. Meça a bancada e o armário antes — ela não é discreta.
 - **Para quem é:** Casa com 5 pessoas ou mais, ou quem recebe visita e faz porção grande de uma vez.
 
-👉 **Ver preço da Mondial AFN-80-BI:** Amazon [**110V**](https://www.amazon.com.br/dp/B0BJFJGW4B?tag=vitrinede0bfc-20) · [**220V**](https://www.amazon.com.br/dp/B0BJFK274J?tag=vitrinede0bfc-20) · [**Mercado Livre**](https://meli.la/2Exeerx)
+👉 **Ver preço da Mondial AFN-80-BI:** [**Amazon (escolha a voltagem na página)**](https://www.amazon.com.br/dp/B0BJFJGW4B?tag=vitrinede0bfc-20) · [**Mercado Livre**](https://meli.la/2Exeerx)
 
 ---
 
@@ -182,7 +182,7 @@ A **Philips NA150** resolve a cena clássica: o frango fica pronto, mas a batata
 - **Ponto de atenção:** Dois cestos menores não substituem um cesto único gigante para uma porção só, e ela ocupa mais largura na bancada.
 - **Para quem é:** Quem faz proteína + acompanhamento todo dia e cansou de esperar uma leva terminar para começar a outra.
 
-👉 **Ver preço da Philips NA150:** Amazon [**110V**](https://www.amazon.com.br/dp/B0DY2MB9WT?tag=vitrinede0bfc-20) · [**220V**](https://www.amazon.com.br/dp/B0DY388PLN?tag=vitrinede0bfc-20) · [**Mercado Livre (voltagem a escolher na página)**](https://meli.la/2DSDxpL)
+👉 **Ver preço da Philips NA150:** [**Amazon (escolha a voltagem na página)**](https://www.amazon.com.br/dp/B0DY2MB9WT?tag=vitrinede0bfc-20) · [**Mercado Livre (voltagem a escolher na página)**](https://meli.la/2DSDxpL)
 
 ---
 
