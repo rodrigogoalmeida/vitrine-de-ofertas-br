@@ -2,6 +2,7 @@
 title: "Qual Smartwatch Comprar? Top 10 Por Faixa de Preço Sem Cair no Erro da Bateria"
 description: "Guia honesto dos 10 smartwatches que valem a pena no Brasil por faixa de preço: Redmi, Amazfit, Huawei, Motorola, Samsung e Apple — e por que bateria de 30 dias, GPS e resistência à água nem sempre significam o que o anúncio sugere."
 pubDate: 2026-12-23
+updatedDate: 2026-12-23
 heroImage: '../../assets/smartwatch-guia.jpg'
 category: "Tecnologia"
 tags: ["smartwatch", "relógio inteligente", "amazfit", "huawei watch", "galaxy watch", "apple watch", "redmi watch", "custo benefício"]
@@ -35,6 +36,38 @@ Para resolver isso, montamos este **Top 10 por faixa de preço**, do relógio ba
 | **Até R$ 2.800** | **Apple Watch SE 3** | OLED sempre ativa | Sim | Até 18 horas | Só iPhone | Quem vive no ecossistema Apple |
 
 *\*Preços de referência vistos em promoções no Brasil em dezembro de 2026. Smartwatch muda de preço toda semana, e Pix, cupom e parcelamento mudam o valor final: confira no link antes de fechar.*
+
+<section class="comparador-vitrine" aria-label="Comparador de smartwatches">
+  <h3>Em dúvida entre dois ou três modelos?</h3>
+  <p>Use nosso comparador: marque até 4 modelos e veja ficha técnica, preço de referência e onde comprar, lado a lado.</p>
+  <button type="button" class="comparador-abrir" aria-expanded="false">Comparar modelos</button>
+  <div class="comparador-corpo" hidden>
+    <p>Marque os modelos que você está em dúvida. Bateria é o teto anunciado pelo fabricante; uso típico e intenso duram menos. Confira preço e versão atuais no link.</p>
+    <div class="comparador-opcoes"></div>
+    <p class="comparador-aviso" aria-live="polite"></p>
+    <div class="comparador-resultado"></div>
+  </div>
+</section>
+<style>
+.comparador-vitrine{border:1px solid #e5e0d5;border-radius:16px;padding:18px;margin:24px 0;background:#fffaf0;color:#222}
+.comparador-vitrine h3{margin:0 0 8px}.comparador-opcoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:14px 0}
+.comparador-opcoes label{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid #e5e0d5;border-radius:10px;padding:10px;cursor:pointer}
+.comparador-resultado{overflow-x:auto}.comparador-resultado table{border-collapse:collapse;min-width:560px;width:100%;background:#fff}
+.comparador-resultado th,.comparador-resultado td{border:1px solid #e5e0d5;padding:10px;text-align:left;vertical-align:top}
+.comparador-resultado a{display:inline-block;background:#ff7a00;color:#fff!important;padding:9px 12px;border-radius:999px;text-decoration:none;font-weight:700}
+.comparador-aviso{font-weight:700;color:#b45309;min-height:1.2em}.comparador-abrir{background:#ff7a00;color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer;font-size:1rem}.comparador-corpo{margin-top:14px}
+</style>
+<script>
+(() => {
+  const produtos = [{"nome": "Redmi Watch 6 Active", "sub": "AMOLED 1,85\"", "preco": "Até R$ 350", "tela": "AMOLED 1,85\" · até 1.200 nits", "bateria": "Até 18 dias leve / 12 típico / 6 intenso", "gps": "Não tem GPS próprio — usa o do celular", "compat": "Android e iPhone", "resistencia": "IP68 — chuva e respingo (não é para nadar)", "loja": "Mercado Livre", "link": "https://meli.la/2yZCBBU"}, {"nome": "Redmi Watch 6 Lite", "sub": "AMOLED 1,96\"", "preco": "Até R$ 450", "tela": "AMOLED 1,96\" · até 1.500 nits", "bateria": "Até 18 dias leve / 12 típico / 6 intenso", "gps": "Sim, integrado com 5 sistemas de satélite", "compat": "Android e iPhone", "resistencia": "5 ATM — natação em piscina/águas rasas", "loja": "Mercado Livre", "link": "https://meli.la/1nfvebv"}, {"nome": "Amazfit Bip 6", "sub": "AMOLED 1,97\"", "preco": "R$ 450 a R$ 550", "tela": "AMOLED 1,97\" · até 2.000 nits", "bateria": "Até 14 dias típico / 6 intenso / 32h de GPS contínuo", "gps": "Sim, 5 sistemas de satélite, com mapas", "compat": "Android e iPhone", "resistencia": "5 ATM — natação em piscina/águas rasas", "loja": "Mercado Livre", "link": "https://meli.la/1GSu9sE"}, {"nome": "Amazfit Bip Max", "sub": "AMOLED 2,07\"", "preco": "Até R$ 550", "tela": "AMOLED 2,07\" · até 3.000 nits (caixa ~50 mm)", "bateria": "550 mAh · até 20 dias típico / 10 intenso / 7 com tela sempre ligada / 40h de GPS", "gps": "Sim, integrado, com mapas", "compat": "Android e iPhone", "resistencia": "5 ATM — natação em piscina/águas rasas", "loja": "Amazon", "link": "https://link.amazon/B03tB7zBy"}, {"nome": "Huawei Watch Fit 5", "sub": "AMOLED 1,82\"", "preco": "R$ 500 a R$ 800", "tela": "AMOLED 1,82\" · até 2.500 nits · 27 g, 9,5 mm", "bateria": "Até 10 dias leve / 7 típico / 4 com tela sempre ligada; recarga sem fio em ~75 min", "gps": "Sim, dupla banda com 5 sistemas (GNSS Sunflower), rotas com mapa", "compat": "Android e iPhone", "resistencia": "5 ATM + IP6X — natação em piscina/águas rasas (não é para sauna/banho quente/mergulho)", "loja": "Mercado Livre", "link": "https://meli.la/2nayow1"}, {"nome": "Motorola Moto Watch Fit", "sub": "OLED 1,9\"", "preco": "Até R$ 800", "tela": "OLED 1,9\" · Gorilla Glass 3 · caixa de alumínio", "bateria": "Até 16 dias anunciados (teto; 5 min de carga ≈ 1 dia de uso)", "gps": "Sim, integrado (GPS + GLONASS)", "compat": "Só Android 12 ou superior (não funciona com iPhone)", "resistencia": "IP68 + 5 ATM — natação em piscina/águas rasas", "loja": "Shopee", "link": "https://s.shopee.com.br/1qebqyfPhn"}, {"nome": "Samsung Galaxy Watch8 40 mm", "sub": "Super AMOLED 1,34\"", "preco": "R$ 880 a R$ 1.100", "tela": "Super AMOLED 1,34\" · até 3.000 nits · cristal de safira", "bateria": "~40h sem tela sempre ligada / ~30h com tela sempre ligada", "gps": "Sim, dupla frequência (L1+L5)", "compat": "Só Android (não funciona com iPhone); ECG/pressão pedem celular Galaxy", "resistencia": "5 ATM + IP68 — natação em piscina/águas rasas", "loja": "Mercado Livre", "link": "https://meli.la/2uFGAky"}, {"nome": "Amazfit T-Rex 3", "sub": "AMOLED 1,5\"", "preco": "Até R$ 1.450", "tela": "AMOLED 1,5\" · até 2.000 nits · caixa de 48,5 mm", "bateria": "Até 27 dias típico / 13 intenso / 42h de GPS no modo preciso", "gps": "Sim, dupla frequência com 6 sistemas, mapas offline e rotas", "compat": "Android e iPhone", "resistencia": "10 ATM — mergulho livre até 45 m", "loja": "TikTok Shop", "link": "https://vt.tiktok.com/ZS9acex5ho2qT-ct9z6/"}, {"nome": "Huawei Watch GT 7 Pro", "sub": "AMOLED 1,47\"", "preco": "Até R$ 1.900", "tela": "AMOLED 1,47\" · até 3.000 nits · titânio e vidro de safira", "bateria": "Até 21 dias moderado / 12 típico / 7 com tela sempre ligada", "gps": "Sim, dupla frequência", "compat": "Android e iPhone", "resistencia": "IP69 + 5 ATM — mergulho livre até 40 m", "loja": "Shopee", "link": "https://s.shopee.com.br/1CxfqxrcZ"}, {"nome": "Apple Watch SE 3", "sub": "OLED sempre ativa", "preco": "Até R$ 2.800", "tela": "OLED LTPO sempre ativa · caixas de 40/44 mm · até 1.000 nits", "bateria": "Até 18h uso normal / 32h no Modo Pouca Energia; ~80% em 45 min", "gps": "Sim, GPS L1 com Galileo e QZSS (versão Cellular é separada)", "compat": "Só iPhone (não funciona com Android)", "resistencia": "Até 50 metros — natação em piscina/águas rasas", "loja": "Amazon", "link": "https://link.amazon/B068sSxvZ"}];
+  document.querySelectorAll('.comparador-vitrine').forEach((raiz) => {
+    const opcoes=raiz.querySelector('.comparador-opcoes'), aviso=raiz.querySelector('.comparador-aviso'), resultado=raiz.querySelector('.comparador-resultado');
+    produtos.forEach((p,i)=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" value="${i}"> <span><strong>${p.nome}</strong><br>${p.sub} · ${p.preco}</span>`;opcoes.appendChild(l);});
+    const render=()=>{const m=[...opcoes.querySelectorAll('input:checked')];if(m.length>4){m[m.length-1].checked=false;aviso.textContent='Você pode comparar até 4 modelos. Desmarque um para trocar.';return;}aviso.textContent=m.length?`${m.length} de 4 modelos selecionados.`:'Marque pelo menos 2 modelos para comparar.';if(m.length<2){resultado.innerHTML='';return;}const sel=m.map(c=>produtos[Number(c.value)]);const linha=(t,c)=>`<tr><th>${t}</th>${sel.map(p=>`<td>${p[c]}</td>`).join('')}</tr>`;resultado.innerHTML=`<table><thead><tr><th>Ficha técnica</th>${sel.map(p=>`<th>${p.nome}</th>`).join('')}</tr></thead><tbody>${linha('Preço de referência','preco')}${linha('Tela','tela')}${linha('Bateria anunciada','bateria')}${linha('GPS','gps')}${linha('Compatibilidade','compat')}${linha('Resistência','resistencia')}${linha('Onde comprar','loja')}<tr><th>Comprar</th>${sel.map(p=>`<td><a href="${p.link}" target="_blank" rel="nofollow sponsored noopener">Ver preço</a></td>`).join('')}</tr></tbody></table>`;};
+    const botao=raiz.querySelector('.comparador-abrir'), corpo=raiz.querySelector('.comparador-corpo');botao.addEventListener('click',()=>{const abrir=corpo.hidden;corpo.hidden=!abrir;botao.setAttribute('aria-expanded',String(abrir));botao.textContent=abrir?'Fechar comparador':'Comparar modelos';});opcoes.addEventListener('change',render);render();
+  });
+})();
+</script>
 
 ---
 
@@ -217,6 +250,25 @@ A bateria é o outro lado da moeda: **até 18 horas em uso normal** e até 7 hor
 - **Faz trilha, corrida longa ou quer bateria extrema:** **Amazfit T-Rex 3**.
 - **Quer premium de verdade sem carregar todo dia:** **Huawei Watch GT 7 Pro**.
 - **Tem iPhone:** **Apple Watch SE 3**, sem pensar duas vezes — só prepare a rotina de recarga.
+
+## Perguntas Frequentes sobre Smartwatch
+
+### Qual smartwatch tem a melhor bateria?
+Entre os modelos deste guia, o Amazfit T-Rex 3 anuncia até 27 dias em uso típico, seguido do Amazfit Bip Max, com até 20 dias típicos. Lembre que esses números são tetos do fabricante: tela sempre ligada, GPS diário e chamadas reduzem bastante a autonomia real.
+
+### Smartwatch sem GPS próprio serve para correr?
+Serve para acompanhar tempo, distância estimada e batimentos usando a localização do celular. Para registrar a rota correndo sem levar o telefone, você precisa de GPS integrado/embutido no relógio — confira essa palavra no anúncio antes de comprar.
+
+### IP68 pode nadar?
+Não é o ideal. IP68 é proteção contra poeira e imersão em condições controladas, boa para chuva e respingo. Para piscina, procure 5 ATM ou resistência declarada para natação.
+
+### Apple Watch funciona com Android? E Galaxy Watch com iPhone?
+Não. Apple Watch só funciona com iPhone, e o Galaxy Watch atual só com Android. Se você troca de celular com frequência, modelos Redmi, Amazfit e Huawei funcionam com os dois sistemas, com algumas limitações de resposta de mensagem no iPhone.
+
+### Smartwatch mede pressão e glicose de verdade?
+Em relógio baratinho sem marca, essas medições costumam ser estimativa sem valor médico. Batimentos, sono, passos e SpO2 de tendência são úteis no dia a dia, mas nenhum smartwatch substitui exame ou avaliação médica.
+
+> 📺 **Casa conectada?** Veja também nosso [guia para transformar TV antiga em Smart](/blog/guia_como_transformar_tv_antiga_em_smart/).
 
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr)**.
 >

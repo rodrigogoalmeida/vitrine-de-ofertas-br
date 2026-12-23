@@ -2,6 +2,7 @@
 title: "Modelos de PS5: diferenças entre Padrão, Slim e Pro, leitor removível e compatibilidade"
 description: "Entenda as diferenças reais entre PS5 Padrão, PS5 Slim (Digital e com Disco) e PS5 Pro, como funciona o leitor removível e quais jogos antigos são compatíveis."
 pubDate: "Dec 04 2026"
+updatedDate: 2026-12-23
 heroImage: "../../assets/ps5-modelos-capa.jpg"
 ---
 
@@ -25,6 +26,45 @@ Neste guia prático da **Vitrine de Ofertas BR**, reunimos tudo o que realmente 
 >
 > 👉 **[Ver ofertas atualizadas de PlayStation 5 no Mercado Livre](https://meli.la/1xCx26Y)**  
 > 👉 **[Conferir preços e bundles de PS5 na Amazon](https://link.amazon/B07xV3z5x)**
+
+<section class="comparador-vitrine" aria-label="Comparador de modelos de PS5">
+  <h3>Em dúvida entre dois ou três modelos?</h3>
+  <p>Use nosso comparador: marque até 4 modelos e veja armazenamento, mídia, tamanho e compatibilidade, lado a lado.</p>
+  <button type="button" class="comparador-abrir" aria-expanded="false">Comparar modelos</button>
+  <div class="comparador-corpo" hidden>
+    <p>Marque os modelos que você está em dúvida. Preço de PS5 muda conforme bundle e forma de pagamento: confira o valor no Pix, o parcelamento, o armazenamento e se acompanha jogos no anúncio. Para os modelos de 2020 e o PS5 Pro, que não têm link específico neste guia, o botão leva às ofertas gerais de PS5 já linkadas no texto — confira o modelo exato antes de fechar.</p>
+    <div class="comparador-opcoes"></div>
+    <p class="comparador-aviso" aria-live="polite"></p>
+    <div class="comparador-resultado"></div>
+  </div>
+</section>
+<style>
+.comparador-vitrine{border:1px solid #e5e0d5;border-radius:16px;padding:18px;margin:24px 0;background:#fffaf0;color:#222}
+.comparador-vitrine h3{margin:0 0 8px}.comparador-opcoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:14px 0}
+.comparador-opcoes label{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid #e5e0d5;border-radius:10px;padding:10px;cursor:pointer}
+.comparador-resultado{overflow-x:auto}.comparador-resultado table{border-collapse:collapse;min-width:560px;width:100%;background:#fff}
+.comparador-resultado th,.comparador-resultado td{border:1px solid #e5e0d5;padding:10px;text-align:left;vertical-align:top}
+.comparador-resultado a{display:inline-block;background:#ff7a00;color:#fff!important;padding:9px 12px;border-radius:999px;text-decoration:none;font-weight:700}
+.comparador-aviso{font-weight:700;color:#b45309;min-height:1.2em}.comparador-abrir{background:#ff7a00;color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer;font-size:1rem}.comparador-corpo{margin-top:14px}
+</style>
+<script>
+(() => {
+  const produtos = [
+    {"nome": "PS5 Padrão (2020)", "resumo": "825 GB · leitor fixo", "preco": "Conferir no link", "armazenamento": "825 GB de SSD (cerca de 667 GB livres)", "midia": "Física e digital — leitor de Blu-ray Ultra HD fixo", "leitor": "Já vem instalado (não é removível)", "tamanho": "Aprox. 390 × 104 × 260 mm · aprox. 4,5 kg (varia por revisão)", "resolucao": "4K até 120 Hz em jogos e TV compatíveis", "retro": "Mais de 99% dos jogos de PS4, inclusive em disco", "controle": "DualSense (DualShock 4 só em jogos de PS4)", "destaque": "Hoje aparece mais no mercado de usados", "loja": "Mercado Livre (ofertas de PS5)", "link": "https://meli.la/1xCx26Y"},
+    {"nome": "PS5 Digital (2020)", "resumo": "825 GB · sem leitor", "preco": "Conferir no link", "armazenamento": "825 GB de SSD (cerca de 667 GB livres)", "midia": "Só digital — sem leitor de disco", "leitor": "Não aceita leitor depois", "tamanho": "Aprox. 390 × 92 × 260 mm · aprox. 3,9 kg (varia por revisão)", "resolucao": "4K até 120 Hz em jogos e TV compatíveis", "retro": "Jogos de PS4 só em versão digital, pela sua conta PSN", "controle": "DualSense (DualShock 4 só em jogos de PS4)", "destaque": "Só vale se estiver muito barato usado", "loja": "Amazon (página PlayStation)", "link": "https://link.amazon/B07xV3z5x"},
+    {"nome": "PS5 Slim Edição Digital", "resumo": "1 TB · leitor modular depois", "preco": "Conferir no link", "armazenamento": "1 TB de SSD (cerca de 848 GB úteis) — conferir anúncio, há versões de 825 GB", "midia": "Digital de fábrica, com encaixe para leitor modular", "leitor": "Sim — Unidade de Disco vendida à parte", "tamanho": "Aprox. 358 × 80 × 216 mm · aprox. 2,6 kg", "resolucao": "4K até 120 Hz em jogos e TV compatíveis", "retro": "PS4 digital de fábrica; em disco, após instalar o leitor modular", "controle": "DualSense (DualShock 4 só em jogos de PS4)", "destaque": "Melhor custo-benefício para começar", "loja": "Mercado Livre", "link": "https://meli.la/1rinCqe"},
+    {"nome": "PS5 Slim com Leitor", "resumo": "1 TB · leitor removível", "preco": "Conferir no link", "armazenamento": "1 TB de SSD (cerca de 848 GB úteis)", "midia": "Física e digital — leitor de Blu-ray Ultra HD removível", "leitor": "Já vem instalado (e é removível)", "tamanho": "Aprox. 358 × 96 × 216 mm · aprox. 3,2 kg", "resolucao": "4K até 120 Hz em jogos e TV compatíveis", "retro": "Mais de 99% dos jogos de PS4, inclusive em disco", "controle": "DualSense (DualShock 4 só em jogos de PS4)", "destaque": "Ideal para mídia física e jogos de PS4 em disco", "loja": "Amazon", "link": "https://link.amazon/B0dHloHKm"},
+    {"nome": "PS5 Pro", "resumo": "2 TB · máximo desempenho", "preco": "Conferir no link", "armazenamento": "2 TB de SSD", "midia": "Digital de fábrica, com encaixe para leitor modular", "leitor": "Sim — mesma Unidade de Disco do Slim, vendida à parte", "tamanho": "Aprox. 388 × 89 × 216 mm · aprox. 3,1 kg (sem leitor)", "resolucao": "4K com PSSR (upscaling por IA) e suporte a telas de 60 Hz e 120 Hz", "retro": "PS4 digital de fábrica; em disco, após instalar o leitor modular", "controle": "DualSense (DualShock 4 só em jogos de PS4)", "destaque": "GPU mais potente, ray tracing avançado e 60 FPS estáveis", "loja": "Shopee (ofertas selecionadas)", "link": "https://s.shopee.com.br/1CUMnPxs1"}
+  ];
+  document.querySelectorAll('.comparador-vitrine').forEach((raiz) => {
+    const opcoes=raiz.querySelector('.comparador-opcoes'), aviso=raiz.querySelector('.comparador-aviso'), resultado=raiz.querySelector('.comparador-resultado');
+    produtos.forEach((p,i)=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" value="${i}"> <span><strong>${p.nome}</strong><br>${p.resumo} · ${p.preco}</span>`;opcoes.appendChild(l);});
+    const render=()=>{const m=[...opcoes.querySelectorAll('input:checked')];if(m.length>4){m[m.length-1].checked=false;aviso.textContent='Você pode comparar até 4 modelos. Desmarque um para trocar.';return;}aviso.textContent=m.length?`${m.length} de 4 modelos selecionados.`:'Marque pelo menos 2 modelos para comparar.';if(m.length<2){resultado.innerHTML='';return;}const sel=m.map(c=>produtos[Number(c.value)]);const linha=(t,c)=>`<tr><th>${t}</th>${sel.map(p=>`<td>${p[c]}</td>`).join('')}</tr>`;resultado.innerHTML=`<table><thead><tr><th>Ficha técnica</th>${sel.map(p=>`<th>${p.nome}</th>`).join('')}</tr></thead><tbody>${linha('Preço','preco')}${linha('Armazenamento','armazenamento')}${linha('Mídia física / digital','midia')}${linha('Dá para instalar leitor depois?','leitor')}${linha('Dimensões e peso','tamanho')}${linha('Resolução / taxa de quadros','resolucao')}${linha('Retrocompatibilidade','retro')}${linha('Controle','controle')}${linha('Destaque','destaque')}${linha('Onde comprar','loja')}<tr><th>Comprar</th>${sel.map(p=>`<td><a href="${p.link}" target="_blank" rel="nofollow sponsored noopener">Ver preço</a></td>`).join('')}</tr></tbody></table>`;};
+    const botao=raiz.querySelector('.comparador-abrir'), corpo=raiz.querySelector('.comparador-corpo');botao.addEventListener('click',()=>{const abrir=corpo.hidden;corpo.hidden=!abrir;botao.setAttribute('aria-expanded',String(abrir));botao.textContent=abrir?'Fechar comparador':'Comparar modelos';});opcoes.addEventListener('change',render);render();
+  });
+})();
+</script>
+
 
 ---
 
@@ -87,6 +127,23 @@ Essa é uma das dúvidas mais comuns antes da compra — e a resposta ajuda bast
 1. **Quer gastar menos agora sem fechar portas no futuro?** Vá de **PS5 Slim Edição Digital (1 TB)** — você aproveita o menor preço de entrada e ainda pode comprar e encaixar o leitor de disco quando quiser.
 2. **Já tem mídia física de PS4 ou gosta de comprar e revender jogos em disco?** O **PS5 Slim com Leitor de Disco** costuma sair mais em conta no pacote fechado do que comprar o console digital e o leitor avulso depois.
 3. **Tem TV 4K 120Hz e quer o topo de desempenho e 2 TB de espaço?** O **PS5 Pro** é o modelo indicado.
+
+## Perguntas Frequentes sobre os Modelos de PS5
+
+### Qual PS5 vale mais a pena comprar hoje?
+Para a maioria das pessoas, o PS5 Slim: a Edição Digital tem o menor preço de entrada e aceita o leitor modular depois, e a versão com Leitor já resolve quem tem jogos em disco. O PS5 Pro é para quem tem TV 4K de 120 Hz e quer o topo de desempenho com 2 TB de espaço. Os modelos de 2020 hoje aparecem mais no mercado de usados.
+
+### PS5 Slim Digital tem 1 TB ou 825 GB?
+Depende da versão: o Slim foi lançado com 1 TB de SSD, mas também existem versões da Edição Digital com 825 GB. Por isso, confira o armazenamento escrito no anúncio antes de fechar — é um dos detalhes da caixa que mais geram confusão na compra.
+
+### Dá para colocar leitor de disco depois no PS5?
+No PS5 Slim Edição Digital e no PS5 Pro, sim: basta comprar a Unidade de Disco modular vendida à parte, encaixar na lateral e parear pela internet na primeira configuração. Já o PS5 Digital original, de 2020, não tem encaixe para leitor — quem compra essa versão fica só nos jogos digitais.
+
+### Jogos de PS4, PS3, PS2 e PS1 rodam no PS5?
+Mais de 99% dos jogos de PS4 rodam no PS5 — em disco, se o console tiver leitor, ou pela sua biblioteca digital da PSN. Já discos físicos de PS1, PS2 e PS3 não são lidos pelo PS5; esses clássicos só aparecem via catálogo digital da PlayStation Plus Deluxe. E o controle DualShock 4 só funciona em jogos de PS4: para jogos de PS5, é obrigatório o DualSense.
+
+### PS5 é um bom presente?
+É um dos presentes mais desejados por quem joga — se a ideia é presentear, confira também nosso [Top 10 de presentes de Natal e Ano Novo de última hora](/blog/top-10-presentes-natal-ano-novo-ultima-hora/) aqui do blog, com opções para diferentes bolsos e perfis.
 
 > 🔥 **Acompanhe os melhores preços de PS5, controles DualSense e jogos:**  
 > * **[Lista de ofertas de PS5 e Acessórios no Mercado Livre](https://meli.la/1xCx26Y)**  

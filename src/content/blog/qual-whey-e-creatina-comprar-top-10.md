@@ -2,6 +2,7 @@
 title: "Qual Suplemento Comprar? Whey, Creatina, BCAA, Albumina e Hipercalórico Sem Jogar Dinheiro Fora"
 description: "Guia honesto de suplementos no Brasil: whey concentrado e isolado, creatina, BCAA, albumina, hipercalórico, maltodextrina e dextrose — o que cada um faz, proteína por dose e quais valem seu dinheiro."
 pubDate: 2026-12-23
+updatedDate: 2026-12-23
 heroImage: '../../assets/suplementos-guia.jpg'
 category: "Saúde e Fitness"
 tags: ["whey protein", "creatina", "bcaa", "albumina", "hipercalórico", "maltodextrina", "dextrose", "suplementos", "academia", "growth", "max titanium", "integralmedica", "dux"]
@@ -31,6 +32,38 @@ Neste guia, montamos um **Top 10 por faixa de preço** com as creatinas puras ma
 | **Até R$ 320** | **Integralmédica Iso Triple Zero 900 g** | Isolado 26 g/dose | Máxima proteína, pouca lactose | Dieta apertada / sensibilidade à lactose |
 
 *\*Preços de referência vistos em novembro/dezembro de 2026. Suplemento muda de preço toda semana, principalmente em janeiro: confira o valor, o sabor e o tamanho no link antes de fechar.*
+
+<section class="comparador-vitrine" aria-label="Comparador de whey e creatina">
+  <h3>Em dúvida entre dois ou três modelos?</h3>
+  <p>Use nosso comparador: marque até 4 modelos e veja ficha técnica, preço de referência e onde comprar, lado a lado.</p>
+  <button type="button" class="comparador-abrir" aria-expanded="false">Comparar modelos</button>
+  <div class="comparador-corpo" hidden>
+    <p>Marque os modelos que você está em dúvida. Preços são as faixas de referência da tabela acima e mudam por sabor e loja; confira o valor atual no link.</p>
+    <div class="comparador-opcoes"></div>
+    <p class="comparador-aviso" aria-live="polite"></p>
+    <div class="comparador-resultado"></div>
+  </div>
+</section>
+<style>
+.comparador-vitrine{border:1px solid #e5e0d5;border-radius:16px;padding:18px;margin:24px 0;background:#fffaf0;color:#222}
+.comparador-vitrine h3{margin:0 0 8px}.comparador-opcoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:14px 0}
+.comparador-opcoes label{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid #e5e0d5;border-radius:10px;padding:10px;cursor:pointer}
+.comparador-resultado{overflow-x:auto}.comparador-resultado table{border-collapse:collapse;min-width:560px;width:100%;background:#fff}
+.comparador-resultado th,.comparador-resultado td{border:1px solid #e5e0d5;padding:10px;text-align:left;vertical-align:top}
+.comparador-resultado a{display:inline-block;background:#ff7a00;color:#fff!important;padding:9px 12px;border-radius:999px;text-decoration:none;font-weight:700}
+.comparador-aviso{font-weight:700;color:#b45309;min-height:1.2em}.comparador-abrir{background:#ff7a00;color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer;font-size:1rem}.comparador-corpo{margin-top:14px}
+</style>
+<script>
+(() => {
+  const produtos = [{"nome": "Creatina Soldiers 300 g", "sub": "Creatina monohidratada", "preco": "Até R$ 45", "tipo": "Monohidratada pura (ingrediente único)", "peso": "300 g · 60 doses de 5 g", "dose": "5 g de creatina por dose (confira o dosador do pote)", "loja": "TikTok Shop", "link": "https://vt.tiktok.com/ZS9acecFjQ6hr-Ikj1D/"}, {"nome": "Creatina Integralmédica Hardcore 300 g", "sub": "Creatina monohidratada", "preco": "Até R$ 45", "tipo": "Monohidratada pura (ingrediente único, sem glúten)", "peso": "300 g · 60 porções de 5 g no rótulo atual", "dose": "5 g de creatina por porção de 5 g (1 dosador) no rótulo atual; lotes antigos eram 3 g — siga o pote recebido", "loja": "Amazon", "link": "https://link.amazon/B070j9rLG"}, {"nome": "Creatina Max Titanium 300 g", "sub": "Creatina monohidratada", "preco": "Até R$ 50", "tipo": "Monohidratada + antiumectante (dióxido de silício), sem glúten", "peso": "300 g · 60 doses de 5 g na recomendação atual da marca", "dose": "5 g/dia na página oficial atual (marcação de 5 g no dosador); rótulos antigos traziam porção de 3 g/100 porções — siga o pote recebido", "loja": "Mercado Livre", "link": "https://meli.la/2ufL3WC"}, {"nome": "Creatina Growth 250 g", "sub": "Creatina monohidratada", "preco": "Até R$ 45", "tipo": "Monohidratada pura (ingrediente único)", "peso": "250 g · cerca de 50 doses de 5 g", "dose": "5 g de creatina por dose", "loja": "Shopee", "link": "https://s.shopee.com.br/6Anb2bRAag"}, {"nome": "Black Skull Whey 100% HD 900 g", "sub": "Blend", "preco": "Até R$ 115", "tipo": "Blend de soro do leite + colágeno (não é whey puro)", "peso": "900 g · 30 doses de 30 g", "dose": "21 g de proteína / dose de 30 g (70% da dose)", "loja": "Shopee", "link": "https://s.shopee.com.br/9V430ZizFB"}, {"nome": "Probiótica 100% Pure Whey 900 g", "sub": "Whey concentrado", "preco": "Até R$ 175", "tipo": "Whey concentrado", "peso": "900 g (refil) · 30 doses de 30 g", "dose": "21 g de proteína / dose de 30 g (70% da dose; varia por sabor)", "loja": "Mercado Livre", "link": "https://meli.la/1bMfPs7"}, {"nome": "Integralmédica Whey 100% Pure 900 g", "sub": "Whey concentrado", "preco": "Até R$ 170", "tipo": "Whey concentrado", "peso": "900 g · 30 doses de 30 g", "dose": "21 g de proteína + 4,6 g de BCAA / dose de 30 g (70% da dose; varia por sabor)", "loja": "Mercado Livre", "link": "https://meli.la/1qJMqWT"}, {"nome": "Growth Whey Concentrado 1 kg", "sub": "Whey concentrado", "preco": "Até R$ 260", "tipo": "Whey concentrado", "peso": "1 kg · 33 doses de 30 g", "dose": "24 g de proteína / dose de 30 g (80% da dose)", "loja": "Mercado Livre", "link": "https://meli.la/1nEWpQH"}, {"nome": "Dux Whey Concentrado 900 g", "sub": "Whey concentrado premium", "preco": "Até R$ 200", "tipo": "Whey concentrado premium (rótulo limpo)", "peso": "900 g · 30 doses de 30 g", "dose": "20 g de proteína / dose de 30 g (67% da dose; varia por sabor)", "loja": "Amazon", "link": "https://link.amazon/B04p5o7h9"}, {"nome": "Integralmédica Iso Triple Zero 900 g", "sub": "Whey isolado", "preco": "Até R$ 320", "tipo": "Whey isolado (zero açúcar adicionado e zero gordura no rótulo)", "peso": "900 g · 30 doses de 30 g", "dose": "26 g de proteína / dose de 30 g (87% da dose; varia por sabor)", "loja": "Amazon", "link": "https://link.amazon/B001LqUme"}];
+  document.querySelectorAll('.comparador-vitrine').forEach((raiz) => {
+    const opcoes=raiz.querySelector('.comparador-opcoes'), aviso=raiz.querySelector('.comparador-aviso'), resultado=raiz.querySelector('.comparador-resultado');
+    produtos.forEach((p,i)=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" value="${i}"> <span><strong>${p.nome}</strong><br>${p.sub} · ${p.preco}</span>`;opcoes.appendChild(l);});
+    const render=()=>{const m=[...opcoes.querySelectorAll('input:checked')];if(m.length>4){m[m.length-1].checked=false;aviso.textContent='Você pode comparar até 4 modelos. Desmarque um para trocar.';return;}aviso.textContent=m.length?`${m.length} de 4 modelos selecionados.`:'Marque pelo menos 2 modelos para comparar.';if(m.length<2){resultado.innerHTML='';return;}const sel=m.map(c=>produtos[Number(c.value)]);const linha=(t,c)=>`<tr><th>${t}</th>${sel.map(p=>`<td>${p[c]}</td>`).join('')}</tr>`;resultado.innerHTML=`<table><thead><tr><th>Ficha técnica</th>${sel.map(p=>`<th>${p.nome}</th>`).join('')}</tr></thead><tbody>${linha('Preço de referência','preco')}${linha('Tipo','tipo')}${linha('Peso / doses','peso')}${linha('Proteína ou creatina por dose','dose')}${linha('Onde comprar','loja')}<tr><th>Comprar</th>${sel.map(p=>`<td><a href="${p.link}" target="_blank" rel="nofollow sponsored noopener">Ver preço</a></td>`).join('')}</tr></tbody></table>`;};
+    const botao=raiz.querySelector('.comparador-abrir'), corpo=raiz.querySelector('.comparador-corpo');botao.addEventListener('click',()=>{const abrir=corpo.hidden;corpo.hidden=!abrir;botao.setAttribute('aria-expanded',String(abrir));botao.textContent=abrir?'Fechar comparador':'Comparar modelos';});opcoes.addEventListener('change',render);render();
+  });
+})();
+</script>
 
 ## Cada Suplemento Serve para Quê? Tabela por Tipo
 
@@ -293,6 +326,25 @@ Resumindo: horário ajuda na praticidade, mas quem constrói resultado é treino
 - **Não consegue comer o suficiente para ganhar peso:** **hipercalórico** ou maltodextrina para completar calorias; fora isso, pule.
 - **Está pensando em BCAA, maltodextrina ou dextrose "para massa":** pule. Sem proteína total do dia, nenhum dos três constrói músculo.
 - **Quer creatina com pureza certificada:** versões Creapure existem, mas custam cerca de 3 vezes mais pelo mesmo uso prático — só pague se rastreabilidade importar para você.
+
+## Perguntas Frequentes sobre Whey e Creatina
+
+### Whey concentrado ou isolado: qual vale mais a pena?
+Para a maioria das pessoas, o concentrado entrega o mesmo papel por bem menos dinheiro. O isolado faz sentido principalmente para quem tem sensibilidade à lactose ou segue uma dieta muito apertada em carboidrato e gordura.
+
+### Creatina precisa tomar todo dia?
+Sim, inclusive no dia de descanso. A creatina funciona por saturação: o estoque no músculo enche com o uso diário ao longo de semanas. Não é pré-treino e não dá efeito imediato.
+
+### BCAA vale a pena comprar?
+Para quase todo mundo, não. Se você já bate a proteína do dia com comida e whey, o BCAA isolado adiciona pouco. O dinheiro costuma render mais em whey, creatina ou comida de verdade.
+
+### Suplemento substitui refeição?
+Não. Suplemento é complemento, nunca substituto de alimentação. Primeiro vem a comida e a proteína total do dia; o pote só preenche o que falta para alcançar o objetivo.
+
+### Qual o melhor horário para tomar whey?
+Quando faltar proteína no dia. O pós-treino é prático, mas a famosa "janela anabólica" de 30 minutos é mito — ela dura horas. O que manda é a proteína total do dia, distribuída nas refeições.
+
+> ⌚ **Treinando com relógio no pulso?** Veja também nosso [guia de smartwatch](/blog/qual-smartwatch-comprar-top-10/) para acompanhar treino, sono e batimentos.
 
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr)**.
 >
