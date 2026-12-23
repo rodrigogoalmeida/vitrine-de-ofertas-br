@@ -1,7 +1,7 @@
 ---
 title: "Qual Smartwatch Comprar? Top 10 Por Faixa de Preço Sem Cair no Erro da Bateria"
 description: "Guia honesto dos 10 smartwatches que valem a pena no Brasil por faixa de preço: Redmi, Amazfit, Huawei, Motorola, Samsung e Apple — e por que bateria de 30 dias, GPS e resistência à água nem sempre significam o que o anúncio sugere."
-pubDate: 2027-01-05
+pubDate: 2026-12-23
 heroImage: '../../assets/smartwatch-guia.jpg'
 category: "Tecnologia"
 tags: ["smartwatch", "relógio inteligente", "amazfit", "huawei watch", "galaxy watch", "apple watch", "redmi watch", "custo benefício"]
@@ -24,15 +24,15 @@ Para resolver isso, montamos este **Top 10 por faixa de preço**, do relógio ba
 | Faixa de Preço* | Modelo | Tela | GPS | Bateria Anunciada | Funciona Com | Ideal Para |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Até R$ 350** | **Redmi Watch 6 Active** | AMOLED 1,85" | Não, usa o do celular | Até 18 dias em uso leve | Android e iPhone | Primeiro smartwatch |
-| **R$ 350 a R$ 450** | **Redmi Watch 6 Lite** | AMOLED 1,96" | Sim, 5 sistemas | Até 18 dias em uso leve | Android e iPhone | Correr sem celular gastando pouco |
+| **Até R$ 450** | **Redmi Watch 6 Lite** | AMOLED 1,96" | Sim, 5 sistemas | Até 18 dias em uso leve | Android e iPhone | Correr sem celular gastando pouco |
 | **R$ 450 a R$ 550** | **Amazfit Bip 6** | AMOLED 1,97" | Sim, com mapas | Até 14 dias típico | Android e iPhone | Equilíbrio geral |
-| **R$ 500 a R$ 650** | **Amazfit Bip Max** | AMOLED 2,07" | Sim, com mapas | Até 20 dias típico | Android e iPhone | Tela grande e bateria |
+| **Até R$ 550** | **Amazfit Bip Max** | AMOLED 2,07" | Sim, com mapas | Até 20 dias típico | Android e iPhone | Tela grande e bateria |
 | **R$ 500 a R$ 800** | **Huawei Watch Fit 5** | AMOLED 1,82" | Sim | Até 10 dias leve / 7 típico | Android e iPhone | Pulso fino e acabamento |
-| **R$ 650 a R$ 1.000** | **Motorola Moto Watch Fit** | OLED 1,9" | Sim | Até 16 dias anunciados | Só Android | Quem já usa Motorola/Android |
+| **Até R$ 800** | **Motorola Moto Watch Fit** | OLED 1,9" | Sim | Até 16 dias anunciados | Só Android | Quem já usa Motorola/Android |
 | **R$ 880 a R$ 1.100** | **Samsung Galaxy Watch8 40 mm** | Super AMOLED 1,34" | Sim, dupla frequência | Cerca de 30–40 horas | Só Android | Apps, pagamento e respostas |
-| **R$ 1.280 a R$ 1.560** | **Amazfit T-Rex 3** | AMOLED 1,5" | Sim, dupla frequência | Até 27 dias típico | Android e iPhone | Trilha, aventura e bateria extrema |
-| **R$ 1.380 a R$ 2.000** | **Huawei Watch GT 7 Pro** | AMOLED 1,47" | Sim, dupla frequência | Até 21 dias moderado / 12 típico | Android e iPhone | Premium sem carregar todo dia |
-| **R$ 2.000 a R$ 3.300** | **Apple Watch SE 3** | OLED sempre ativa | Sim | Até 18 horas | Só iPhone | Quem vive no ecossistema Apple |
+| **Até R$ 1.450** | **Amazfit T-Rex 3** | AMOLED 1,5" | Sim, dupla frequência | Até 27 dias típico | Android e iPhone | Trilha, aventura e bateria extrema |
+| **Até R$ 1.900** | **Huawei Watch GT 7 Pro** | AMOLED 1,47" | Sim, dupla frequência | Até 21 dias moderado / 12 típico | Android e iPhone | Premium sem carregar todo dia |
+| **Até R$ 2.800** | **Apple Watch SE 3** | OLED sempre ativa | Sim | Até 18 horas | Só iPhone | Quem vive no ecossistema Apple |
 
 *\*Preços de referência vistos em promoções no Brasil em dezembro de 2026. Smartwatch muda de preço toda semana, e Pix, cupom e parcelamento mudam o valor final: confira no link antes de fechar.*
 
@@ -53,7 +53,7 @@ O **Redmi Watch 6 Active** é a porta de entrada certa: tela **AMOLED de 1,85 po
 - **Ponto de atenção:** **Não tem GPS próprio.** Para registrar rota de corrida ou pedal, ele depende da localização do celular. E o IP68 é para chuva e respingo, não é o modelo para treinar natação.
 - **Para quem é:** Quem quer notificações, passos, sono, batimentos e treino na academia sem gastar muito — e sempre anda com o celular junto.
 
-👉 [**Ver preço do Redmi Watch 6 Active**](LINK_AFILIADO_REDMI_WATCH_6_ACTIVE)
+👉 [**Ver preço do Redmi Watch 6 Active**](https://meli.la/2yZCBBU)
 
 
 ### 2. Redmi Watch 6 Lite — GPS de Verdade Gastando Pouco
@@ -66,7 +66,7 @@ O **Redmi Watch 6 Lite** corrige justamente os dois pontos fracos do Active: tra
 - **Ponto de atenção:** Continua sem pagamento por aproximação e sem loja de apps. E “12 dias típico” vira menos se você usar tela sempre ligada e GPS todo dia.
 - **Para quem é:** Corredor ou ciclista iniciante que quer rota registrada sem levar o telefone e sem pagar preço de relógio esportivo profissional.
 
-👉 [**Ver preço do Redmi Watch 6 Lite**](LINK_AFILIADO_REDMI_WATCH_6_LITE)
+👉 [**Ver preço do Redmi Watch 6 Lite**](https://meli.la/1nfvebv)
 
 
 ### 3. Amazfit Bip 6 — O Equilíbrio Que a Maioria Deveria Comprar
@@ -79,7 +79,7 @@ O **Amazfit Bip 6** é o ponto de equilíbrio da lista: tela **AMOLED de 1,97 po
 - **Ponto de atenção:** Não é relógio de aplicativo nem de pagamento no pulso. E o roteiro de atualizações dele é mais curto que o do irmão maior, o Bip Max.
 - **Para quem é:** Quem quer um relógio só para treino, sono e notificações, sem carregar toda noite e sem pensar muito.
 
-👉 [**Ver preço do Amazfit Bip 6**](LINK_AFILIADO_AMAZFIT_BIP_6)
+👉 [**Ver preço do Amazfit Bip 6**](https://meli.la/1GSu9sE)
 
 
 ### 4. Amazfit Bip Max — Tela Gigante e Bateria de Verdade
@@ -92,7 +92,7 @@ O **Bip Max** pega a receita do Bip 6 e aumenta tudo: tela **AMOLED de 2,07 pole
 - **Ponto de atenção:** A caixa é grande, na casa dos 50 mm. Em pulso fino, ele aparece — e pode incomodar para dormir. Meça seu pulso antes.
 - **Para quem é:** Quem tem pulso maior, vista cansada para letra pequena ou simplesmente odeia carregar relógio.
 
-👉 [**Ver preço do Amazfit Bip Max**](LINK_AFILIADO_AMAZFIT_BIP_MAX)
+👉 [**Ver preço do Amazfit Bip Max**](https://link.amazon/B03tB7zBy)
 
 ---
 
@@ -111,7 +111,7 @@ O **Huawei Watch Fit 5** é o relógio para quem acha os modelos retangulares gr
 - **Ponto de atenção:** Bateria menor que a dos Amazfit da mesma faixa e preço que oscila muito entre Pix, cupom e loja. Compare antes de fechar.
 - **Para quem é:** Quem prioriza conforto e acabamento, treina corrida ou caminhada e não quer um trambolho no pulso.
 
-👉 [**Ver preço do Huawei Watch Fit 5**](LINK_AFILIADO_HUAWEI_WATCH_FIT_5)
+👉 [**Ver preço do Huawei Watch Fit 5**](https://meli.la/2nayow1)
 
 
 ### 6. Motorola Moto Watch Fit — Para Quem Já Vive no Android
@@ -124,7 +124,7 @@ O **Moto Watch Fit** traz tela **OLED de 1,9 polegada** com Gorilla Glass 3, cor
 - **Ponto de atenção:** Só Android, sem alto-falante e microfone para atender chamada no relógio, e os “16 dias” são o teto do anúncio — com GPS e tela sempre ligada, espere bem menos.
 - **Para quem é:** Usuário de Android, especialmente Motorola, que quer um relógio de treino bonito sem pagar preço de Galaxy Watch.
 
-👉 [**Ver preço do Moto Watch Fit**](LINK_AFILIADO_MOTO_WATCH_FIT)
+👉 [**Ver preço do Moto Watch Fit**](https://s.shopee.com.br/1qebqyfPhn)
 
 
 ### 7. Samsung Galaxy Watch8 40 mm — O Completo do Android (Que Carrega Todo Dia)
@@ -139,7 +139,7 @@ O preço dessa completude é a bateria: são **cerca de 30 horas com a tela semp
 - **Ponto de atenção:** **Não funciona com iPhone.** Bateria de um dia e meio no melhor cenário. E confira se a oferta é a versão Bluetooth ou LTE, porque o preço muda muito.
 - **Para quem é:** Quem tem Android, principalmente Samsung, e quer o relógio como extensão do celular — aceitando carregar sempre.
 
-👉 [**Ver preço do Galaxy Watch8 40 mm**](LINK_AFILIADO_GALAXY_WATCH8_40MM)
+👉 [**Ver preço do Galaxy Watch8 40 mm**](https://meli.la/2uFGAky)
 
 ---
 
@@ -158,7 +158,7 @@ O **Amazfit T-Rex 3** é o campeão de autonomia da lista: **até 27 dias em uso
 - **Ponto de atenção:** Caixa grande de 48,5 mm e pesada para pulso fino. Não atende ligações pelo relógio. É ferramenta de aventura, não relógio discreto de escritório.
 - **Para quem é:** Quem faz trilha, corrida longa, pedal ou viaja sem querer pensar em carregador por semanas.
 
-👉 [**Ver preço do Amazfit T-Rex 3**](LINK_AFILIADO_AMAZFIT_TREX_3)
+👉 [**Ver preço do Amazfit T-Rex 3**](https://vt.tiktok.com/ZS9acex5ho2qT-ct9z6/) — R$ 1.444,00 para novo cliente no TikTok Shop (de R$ 1.999,00), em 12x de R$ 120,33 sem juros, visto em 23/12/2026; confira o preço atual no link.
 
 
 ### 9. Huawei Watch GT 7 Pro — Premium Sem Carregar Todo Dia
@@ -171,7 +171,7 @@ O **Huawei Watch GT 7 Pro** é a resposta para quem quer acabamento premium sem 
 - **Ponto de atenção:** Não tem a loja de aplicativos nem a integração profunda de um Galaxy Watch ou Apple Watch. Você paga por construção, sensores e bateria — não por apps.
 - **Para quem é:** Quem quer um relógio bonito, completo em saúde e esporte, e se recusa a carregar todo dia.
 
-👉 [**Ver preço do Huawei Watch GT 7 Pro**](LINK_AFILIADO_HUAWEI_WATCH_GT7_PRO)
+👉 [**Ver preço do Huawei Watch GT 7 Pro**](https://s.shopee.com.br/1CxfqxrcZ)
 
 
 ### 10. Apple Watch SE 3 — O Único Certo Para Quem Tem iPhone
@@ -186,7 +186,7 @@ A bateria é o outro lado da moeda: **até 18 horas em uso normal** e até 7 hor
 - **Ponto de atenção:** **Só funciona com iPhone.** Não tem ECG nem app de oxigênio no sangue dos modelos mais caros. E confira se a oferta é GPS ou GPS + Cellular: a segunda custa bem mais e pede plano de operadora.
 - **Para quem é:** Quem tem iPhone e quer o relógio que simplesmente funciona com ele, aceitando a recarga diária.
 
-👉 [**Ver preço do Apple Watch SE 3**](LINK_AFILIADO_APPLE_WATCH_SE_3)
+👉 [**Ver preço do Apple Watch SE 3**](https://link.amazon/B068sSxvZ)
 
 ---
 
