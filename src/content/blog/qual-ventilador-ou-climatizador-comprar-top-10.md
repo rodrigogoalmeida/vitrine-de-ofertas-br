@@ -18,6 +18,38 @@ Neste guia, montamos um **Top 10 por faixa de preço e formato** — mesa, colun
 
 > 💡 **Quer ir direto para as ofertas do dia?** Acesse nossa vitrine atualizada: [**Ver Vitrine de Ofertas BR →**](https://beacons.ai/vitrinedeofertasbr/ofertas)
 
+
+---
+
+## Climatizador gela mesmo? Ventilador ou climatizador: qual vale a pena?
+
+**Resposta direta: climatizador não gela igual ar-condicionado.** Ele refresca alguns graus por evaporação da água e **aumenta a umidade** do ar. Vale a pena em **clima quente e seco**, com janela ou porta aberta para renovar o ar. Em cidade úmida, litoral ou quarto totalmente fechado, o efeito quase some e o ambiente pode ficar abafado — nesses casos, ventilador forte é a escolha mais honesta. E se a ideia é baixar a temperatura de verdade e controlar os graus, o aparelho certo é o ar-condicionado.
+
+| Sua situação | O que escolher | Modelos deste guia |
+| :--- | :--- | :--- |
+| Clima seco, quer vento mais fresco sem instalar nada | Climatizador, com janela ou porta aberta | Mondial Fresh Air CL-03, Midea Liva e Ventisol Clin 16 |
+| Clima úmido, litoral ou dia de chuva | Ventilador de mesa ou coluna | Mondial VSP-30-B, Britânia BVC41A e Mondial VSP-40C |
+| Quer vento forte na cara, em qualquer clima | Coluna de 40/50 cm (olhe a vazão de ar, não só os watts) | Mondial VSP-40C, Arno VE70 e Arno VB52 |
+| Quer dormir em silêncio, com controle remoto e timer | Ventilador de torre ou climatizador silencioso | Mondial Air Tower, WAP Air Silence e Midea Liva |
+| Quer frio de verdade, com temperatura controlada | Ar-condicionado — veja [nosso guia de ar-condicionado inverter](/blog/ar-condicionado-inverter-vale-a-pena/) | — |
+
+Resumo de bolso: **ventilador move o ar** e o frescor vem do vento na pele, em qualquer clima; **climatizador deixa o vento alguns graus mais fresco e mais úmido**, e só rende bem onde o ar é seco. Nenhum dos dois substitui ar-condicionado.
+
+## Ventilador ou climatizador gasta muita energia?
+
+**Resposta direta: os dois gastam pouco — bem menos que um ar-condicionado.** O consumo depende da potência de cada modelo: neste guia, vai de 45 W (torre) a 160 W (coluna forte). Ligado 8 horas por dia, todo dia, o gasto fica entre cerca de 11 e 32 kWh no mês nos modelos abaixo. A conta é potência em kW × horas de uso; multiplique os kWh pela tarifa da sua conta de luz para saber o valor em reais.
+
+| Modelo deste guia | Potência | Consumo estimado (8 h por dia, 30 dias) |
+| :--- | :--- | :--- |
+| Mondial Air Tower VTR-01-B (torre) | 45 W | ≈ 10,8 kWh/mês |
+| Midea Liva (climatizador) | 60 W | ≈ 14,4 kWh/mês |
+| WAP Air Silence (torre) | 70 W | ≈ 16,8 kWh/mês |
+| Mondial Fresh Air CL-03 (climatizador) | 80 W | ≈ 19,2 kWh/mês |
+| Ventisol Clin 16 (climatizador) | 130 W | ≈ 31,2 kWh/mês |
+| Mondial VSP-40C (coluna) | 140 W | ≈ 33,6 kWh/mês |
+
+Ou seja: entre ventilador e climatizador, energia não é o critério que decide — quem decide é o clima da sua cidade e o tipo de vento que você quer.
+
 ## Tabela Comparativa Rápida (Bate-Olho)
 
 | Faixa de Preço* | Modelo | Tipo | Destaque Principal | Ideal Para |
@@ -270,6 +302,20 @@ Funciona pior. Como ele adiciona umidade ao ar, em dia úmido, chuvoso ou em cid
 ### Ventilador de coluna é bivolt?
 Na maioria dos casos, não. Ventiladores e climatizadores costumam ter versões separadas de 127 V e 220 V. Confira a voltagem da sua tomada e escolha a versão certa na página do produto.
 
+### Climatizador vale a pena?
+Vale em região de clima quente e seco, para quem mora de aluguel, não pode instalar ar-condicionado ou quer reforço num cômodo sem ar — desde que dê para deixar janela ou porta aberta. Em cidade úmida ou litoral, ele rende pouco e um ventilador forte resolve com menos trabalho e sem reabastecer água.
+
+### Pode dormir com climatizador ligado no quarto fechado?
+Não é o ideal. Diferente do ar-condicionado, o climatizador precisa de janela ou porta aberta para o ar úmido sair e entrar ar novo. Em quarto totalmente fechado a noite toda, a umidade satura, o refresco acaba e o ambiente pode ficar abafado.
+
+### Qual ventilador é mais silencioso para dormir?
+Neste guia, os de torre: Mondial Air Tower e WAP Air Silence têm modo noturno, controle remoto e timer, com vento suave. Ventilador de coluna venta bem mais forte, mas na velocidade máxima faz barulho em qualquer marca — para quarto, olhe modo noturno/dormir, timer e controle remoto, que é o que você usa toda noite.
+
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr)**.
 >
 > *Transparência: alguns links deste guia são de afiliado. Se você comprar por eles, a Vitrine de Ofertas BR pode receber uma pequena comissão, sem custo a mais para você. Preços, disponibilidade de estoque, voltagem e condições de parcelamento podem mudar a qualquer momento conforme a loja. Confira sempre no link antes de comprar.*
+
+## Leia também no blog
+
+- [Ar-condicionado inverter vale a pena?](/blog/ar-condicionado-inverter-vale-a-pena/)
+- [Qual robô aspirador comprar? Top 10](/blog/qual-robo-aspirador-comprar-top-10/)

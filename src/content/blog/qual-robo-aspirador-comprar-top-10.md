@@ -20,6 +20,21 @@ Para resolver isso de vez, montamos este **Top 10 organizado por faixa de preço
 
 > 💡 **Quer ir direto para as ofertas do dia?** Acesse nossa vitrine atualizada: [**Ver Vitrine de Ofertas BR →**](https://beacons.ai/vitrinedeofertasbr/ofertas)
 
+## Robô aspirador vale a pena?
+
+**Resposta direta: vale a pena para manter o chão sem pó, cabelo e pelo de pet todo dia sem você pegar a vassoura — não vale se você espera que ele substitua a faxina.** Robô aspirador é manutenção diária: ele aspira o piso, entra embaixo da cama e do sofá e, nos modelos com pano, passa um pano úmido no piso frio. Canto de parede, sujeira grudada, tapete felpudo e escada continuam sendo trabalho seu. Quem entende isso costuma amar; quem compra achando que nunca mais vai varrer, se frustra.
+
+| Sua casa | Vale a pena? | O que olhar na compra |
+| :--- | :--- | :--- |
+| Cachorro ou gato soltando pelo | **Sim, é onde ele mais ajuda** | Reservatório grande ou base autoesvaziante e escova que não enrola pelo |
+| Apartamento de piso frio ou laminado | **Sim** | Mapeamento a laser se tiver vários cômodos; sem mapa já resolve espaço pequeno e livre |
+| Casa grande, vários cômodos | **Sim, com mapeamento** | Laser LDS/LiDAR, limpeza por cômodo e voltar para carregar e continuar de onde parou |
+| Quer que ele passe pano de verdade | **Sim, no modelo certo** | Pano giratório ou vibratório esfrega; pano fixo só arrasta pano úmido e dá brilho |
+| Tapete felpudo, fio e brinquedo pelo chão | **Pouco** | Ele enrosca e trava; só rende se você recolher o chão antes de ligar |
+| Espera nunca mais fazer faxina | **Não** | Ele reduz a frequência de varrer, não elimina a limpeza pesada |
+
+Os três critérios que decidem a compra são, nesta ordem: **mapeamento** (com laser, ele limpa em linhas, por cômodo e com zonas proibidas; sem mapa, anda batendo e repete lugar), **tipo de pano** (fixo, giratório ou vibratório) e **base** (só carrega ou esvazia o pó sozinha por semanas). O número de Pa da caixa vem depois disso tudo — é o que a tabela abaixo organiza por faixa de preço.
+
 ## Tabela Comparativa Rápida (Bate-Olho)
 
 | Faixa de Preço* | Modelo | Navegação | Pano | Base | Ideal Para |
@@ -302,14 +317,32 @@ Vale em apartamento pequeno, com chão livre e poucos cômodos, para manutençã
 ### O robô volta sozinho para carregar e continua a limpeza?
 Nos modelos com mapeamento, sim: se a bateria acaba no meio do serviço, ele retorna à base, carrega e volta ao ponto onde parou para terminar, quantas vezes for necessário. Robô sem mapa geralmente não sabe onde parou.
 
-### Robô aspirador limpa coisa molhada e mancha do piso?
+### Robô aspirador passa pano de verdade? Limpa mancha do piso?
 Pano fixo só arrasta pano úmido e dá brilho em piso já limpo. Para mancha e sujeira grudada, procure pano giratório ou vibratório. Mesmo assim, nenhum robô substitui a faxina pesada de vez em quando, e líquido derramado em quantidade continua sendo trabalho do pano de chão.
 
 ### Preciso de mais de um robô aspirador?
 Só em casos específicos: casa com dois andares (robô não sobe escada) ou casa muito grande com áreas separadas. Na maioria das casas térreas, um robô com mapa, bateria boa e retorno automático resolve melhor que dois baratinhos sem mapa.
+
+### Robô aspirador vale a pena mesmo ou é dinheiro jogado fora?
+Vale para quem tem piso frio ou laminado, chão relativamente livre e quer o chão em dia entre uma faxina e outra — principalmente em casa com pet. Vira dinheiro jogado fora em três situações: casa com fio, meia e brinquedo espalhados pelo chão, tapete felpudo em todo canto, e quem compra esperando nunca mais varrer nem passar pano na mão.
+
+### Robô aspirador serve para pelo de pet e cabelo?
+Serve, e é justamente o uso em que ele mais faz diferença, porque recolhe pelo e cabelo todo dia antes de acumular no canto. Para não esvaziar o reservatório a toda hora, prefira reservatório grande (como os 610 ml do Philco PAS26P) ou base autoesvaziante (Tapo, Roborock e Dreame desta lista), e escova pensada para não enrolar cabelo. Mesmo assim, tirar o cabelo enrolado da escova vira uma manutenção rápida de rotina.
+
+### Robô aspirador com mapeamento vale a pena? Qual a diferença para o sem mapa?
+Vale a partir de casa com vários cômodos ou mais de uns 60 m². Com mapeamento a laser (LDS/LiDAR), o robô desenha a planta da casa no aplicativo, limpa em linhas organizadas, aceita zona proibida (o cantinho do pet, o quarto do bebê) e volta para carregar e continua de onde parou. Sem mapa, ele anda até bater, muda de direção e pode passar três vezes no mesmo lugar esquecendo um cômodo inteiro — em apartamento pequeno e livre, isso ainda resolve pelo preço.
+
+### Robô aspirador substitui aspirador de pó e faxina?
+Não substitui. Ele mantém o chão livre de poeira, pelo e farelo no dia a dia, mas não limpa sofá, escada, canto de parede nem sujeira grudada. Pense nele como o funcionário da manutenção diária: a faxina pesada continua existindo, só fica bem mais espaçada.
 
 > 🏠 **Montando a casa inteligente?** Veja também nosso [guia de ventilador e climatizador](/blog/qual-ventilador-ou-climatizador-comprar-top-10/) para o verão.
 
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr)**.
 >
 > *Transparência: alguns links deste guia são de afiliado. Se você comprar por eles, a Vitrine de Ofertas BR pode receber uma pequena comissão, sem custo a mais para você. Preços, disponibilidade de estoque, voltagem, garantia e condições de parcelamento podem mudar a qualquer momento conforme a loja. Confira sempre no link antes de comprar.*
+
+## Leia também no blog
+
+- [Qual ventilador ou climatizador comprar? Top 10](/blog/qual-ventilador-ou-climatizador-comprar-top-10/)
+- [Qual air fryer comprar? Top 10](/blog/qual-air-fryer-comprar-top-10-guia-completo/)
+- [Ar-condicionado inverter vale a pena?](/blog/ar-condicionado-inverter-vale-a-pena/)

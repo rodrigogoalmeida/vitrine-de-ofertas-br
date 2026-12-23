@@ -16,6 +16,23 @@ Neste guia, montamos um **Top 10 por faixa de preço** com as creatinas puras ma
 
 > 💡 **Quer ir direto para as ofertas do dia?** Acesse nossa vitrine atualizada: [**Ver Vitrine de Ofertas BR →**](https://beacons.ai/vitrinedeofertasbr/ofertas)
 
+---
+
+## Whey ou creatina: qual comprar primeiro?
+
+**Resposta direta: depende do seu prato, não do treino.** Whey e creatina não competem, porque fazem coisas diferentes: whey é proteína em pó, para completar a proteína que falta no seu dia; creatina é reserva de energia rápida do músculo, para render um pouco mais nas séries curtas e pesadas. Um não substitui o outro.
+
+A pergunta que resolve a compra é uma só: **você já bate a proteína do dia só com comida?**
+
+| Sua situação | Compre primeiro | Por quê |
+| :--- | :--- | :--- |
+| Come pouca carne, ovo, leite ou feijão, ou vive pulando refeição | **Whey** | Sem proteína suficiente no dia, nenhum outro suplemento compensa — o whey tapa esse buraco de forma prática |
+| Já come proteína em todas as refeições e treina musculação | **Creatina** | O whey viraria só conveniência; a creatina entrega o efeito que a comida sozinha não entrega, e o pote rende meses |
+| Falta proteína **e** treina força com constância | **Os dois**, se couber no bolso | Dá para misturar a creatina no shake de whey; não há conflito entre eles |
+| Está começando agora e a alimentação está bagunçada | **Comida primeiro** | Suplemento é complemento: organize refeição, sono e frequência de treino antes de encher a prateleira de pote |
+
+Neste guia, as creatinas puras ficam na faixa de até R$ 45–50 o pote e os wheys concentrados começam bem abaixo do isolado — preços de referência de novembro/dezembro de 2026, confira no link. Ou seja: se o orçamento só permite um pote por vez, use a tabela acima; se permite os dois, a dupla whey concentrado + creatina monohidratada pura é a base que resolve a maioria dos casos.
+
 ## Tabela Comparativa Rápida (Bate-Olho)
 
 | Faixa de Preço* | Modelo | Tipo | Destaque Principal | Ideal Para |
@@ -332,8 +349,11 @@ Resumindo: horário ajuda na praticidade, mas quem constrói resultado é treino
 ### Whey concentrado ou isolado: qual vale mais a pena?
 Para a maioria das pessoas, o concentrado entrega o mesmo papel por bem menos dinheiro. O isolado faz sentido principalmente para quem tem sensibilidade à lactose ou segue uma dieta muito apertada em carboidrato e gordura.
 
+### Whey ou creatina: qual comprar primeiro?
+Se falta proteína na sua comida, o whey vem primeiro. Se você já bate a proteína do dia com alimentação e treina musculação, a creatina entrega mais pelo dinheiro. Os dois fazem coisas diferentes e podem ser usados juntos — inclusive misturando a creatina no shake.
+
 ### Creatina precisa tomar todo dia?
-Sim, inclusive no dia de descanso. A creatina funciona por saturação: o estoque no músculo enche com o uso diário ao longo de semanas. Não é pré-treino e não dá efeito imediato.
+Sim, inclusive no dia de descanso. A creatina funciona por saturação: o estoque no músculo enche com o uso diário ao longo de semanas — na dose diária comum, leva cerca de 3 a 4 semanas para encher, sem precisar de fase de saturação. Não é pré-treino e não dá efeito imediato: o horário importa pouco, o que manda é não pular os dias. Se esquecer um dia, tome a dose normal no dia seguinte, sem dobrar. Siga sempre a dose indicada no rótulo do pote que você comprou.
 
 ### BCAA vale a pena comprar?
 Para quase todo mundo, não. Se você já bate a proteína do dia com comida e whey, o BCAA isolado adiciona pouco. O dinheiro costuma render mais em whey, creatina ou comida de verdade.
@@ -344,8 +364,16 @@ Não. Suplemento é complemento, nunca substituto de alimentação. Primeiro vem
 ### Qual o melhor horário para tomar whey?
 Quando faltar proteína no dia. O pós-treino é prático, mas a famosa "janela anabólica" de 30 minutos é mito — ela dura horas. O que manda é a proteína total do dia, distribuída nas refeições.
 
+### Pode tomar whey e creatina juntos?
+Pode. Não há conflito entre os dois: muita gente mistura a dose de creatina no shake de whey justamente para não esquecer. O whey entra quando faltar proteína no dia; a creatina, todo dia, no horário que você lembrar.
+
 > ⌚ **Treinando com relógio no pulso?** Veja também nosso [guia de smartwatch](/blog/qual-smartwatch-comprar-top-10/) para acompanhar treino, sono e batimentos.
 
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr)**.
 >
 > *Transparência: alguns links deste guia são de afiliado. Se você comprar por eles, a Vitrine de Ofertas BR pode receber uma pequena comissão, sem custo a mais para você. Preços, sabores, tamanhos e disponibilidade podem mudar a qualquer momento conforme a loja. Confira sempre no link antes de comprar. Suplemento alimentar não é medicamento; em caso de dúvida sobre uso, procure um profissional de saúde.*
+
+## Leia também no blog
+
+- [Qual smartwatch comprar? Top 10](/blog/qual-smartwatch-comprar-top-10/)
+- [Top 10 fones Bluetooth](/blog/top_10_fones_bluetooth_guia_completo_para_n_o_jogar_dinheiro_fora/)

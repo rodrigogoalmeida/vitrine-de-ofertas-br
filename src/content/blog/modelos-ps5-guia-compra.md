@@ -12,6 +12,26 @@ Neste guia prático da **Vitrine de Ofertas BR**, reunimos tudo o que realmente 
 
 ---
 
+## Dá para colocar leitor de disco no PS5 depois?
+
+**Resposta direta: sim, no PS5 Slim Edição Digital e no PS5 Pro.** Os dois aceitam a **Unidade de Disco modular oficial da Sony (modelo CFI-ZDD1)**, vendida separadamente. Você remove a tampa lateral, encaixa o leitor e faz o pareamento com o console conectado à internet na primeira configuração.
+
+**Não dá no PS5 Digital original de 2020.** Ele não tem o encaixe do leitor modular, então continua apenas com jogos digitais. Também não serve leitor de PS4, leitor externo USB ou unidade genérica: precisa ser a unidade oficial feita para o PS5 Slim/Pro.
+
+| Seu console | Aceita leitor depois? | O que comprar |
+| :--- | :--- | :--- |
+| PS5 Slim Edição Digital (série CFI-2000) | **Sim** | Unidade de Disco CFI-ZDD1 |
+| PS5 Pro (série CFI-7000) | **Sim** | Unidade de Disco CFI-ZDD1 |
+| PS5 Slim com Leitor | Já vem instalado | Nada, o leitor é removível |
+| PS5 Digital de 2020 | **Não** | Não há leitor compatível |
+| PS5 Padrão de 2020 | Já vem instalado | Leitor fixo de fábrica |
+
+Antes de comprar, confira o código do modelo na caixa ou na etiqueta do console. Se o seu é Slim Digital ou Pro, o leitor avulso resolve. Se é o Digital de 2020, a única forma de usar disco é trocar pelo Slim com Leitor ou pelo Padrão.
+
+> 👉 **[Unidade de Disco Avulsa para PS5 Slim / Pro — ver disponibilidade](https://link.amazon/B0aqE6xU8)**
+
+---
+
 ## Resumo rápido: qual PS5 faz mais sentido hoje?
 
 | Modelo | Armazenamento | Leitor de disco | Dá para instalar leitor depois? | Indicação principal |
@@ -153,3 +173,8 @@ Mais de 99% dos jogos de PS4 rodam no PS5 — em disco, se o console tiver leito
 >🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr/ofertas)**.
 >
 > *Aviso: Preços, disponibilidade de estoque e condições de parcelamento podem mudar a qualquer momento conforme a loja.*
+
+## Leia também no blog
+
+- [Como transformar TV antiga em Smart](/blog/guia_como_transformar_tv_antiga_em_smart/)
+- [Top 10 fones Bluetooth](/blog/top_10_fones_bluetooth_guia_completo_para_n_o_jogar_dinheiro_fora/)

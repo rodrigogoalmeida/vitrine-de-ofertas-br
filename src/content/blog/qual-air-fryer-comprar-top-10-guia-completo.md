@@ -20,6 +20,34 @@ Para resolver isso de vez, montamos este **Top 10 organizado por faixa de preço
 
 > 💡 **Quer ir direto para as ofertas do dia?** Acesse nossa vitrine atualizada: [**Ver Vitrine de Ofertas BR →**](https://beacons.ai/vitrinedeofertasbr/ofertas)
 
+
+---
+
+## Qual tamanho de air fryer comprar? Quantos litros para 2, 4 ou mais pessoas?
+
+**Resposta direta: para 1 a 3 pessoas, cesto de 4 a 4,5 litros resolve; para 3 a 5 pessoas, prefira 6,2 a 6,5 litros; para família grande, 8 litros, forno de 11/12 litros ou duplo cesto.** Comprar pequena demais obriga a fazer a comida em duas levas — e é aí que a air fryer perde a praticidade. Na dúvida entre dois tamanhos próximos, suba um degrau: o espaço que ela ocupa na bancada muda pouco.
+
+| Quantas pessoas comem | Tamanho indicado | Modelos deste guia |
+| :--- | :--- | :--- |
+| 1 a 3 pessoas | Cesto de 4 a 4,5 L | Elgin Quad Fry 4,2 L, Mondial AFN-40-BI 4 L e Midea Widemax 4,5 L |
+| 3 a 5 pessoas | Cesto de 6,2 a 6,5 L | Britânia BAF65A 6,5 L, Philips Walita NA130 e NA230 de 6,2 L |
+| 5 pessoas ou mais | Cesto de 8 L, forno de 11/12 L ou duplo cesto | Mondial AFN-80-BI 8 L, Britânia Oven 11 L, Mondial Oven 12 L e Philips NA150 |
+
+E atenção ao truque do litro: capacidade total, volume útil e volume interno de forno são números diferentes. O que manda na crocância é a comida espalhada em camada única, sem empilhar — por isso cesto quadrado e cesto largo aproveitam melhor que cesto redondo e estreito de mesmo litro.
+
+## Air fryer gasta muita energia?
+
+**Resposta direta: a potência é alta (neste guia, de 1.400 W a 2.450 W), mas ela fica ligada poucos minutos por preparo — então o gasto no mês costuma ser menor do que a fama sugere.** A conta é simples: potência em kW × horas de uso. Um modelo de 1.500 W ligado por 20 minutos consome no máximo cerca de **0,5 kWh**; usado 30 minutos por dia, dá até **22,5 kWh no mês**. Na prática, tende a ser menos, porque a resistência liga e desliga para manter a temperatura.
+
+| Potência do modelo | 20 minutos de uso | 30 min por dia, no mês (30 dias) |
+| :--- | :--- | :--- |
+| 1.400 W | ≈ 0,47 kWh | ≈ 21 kWh |
+| 1.500 W | 0,5 kWh | 22,5 kWh |
+| 1.700 W | ≈ 0,57 kWh | ≈ 25,5 kWh |
+| 2.000 W | ≈ 0,67 kWh | 30 kWh |
+
+Para porção pequena, ela costuma gastar menos que o forno elétrico grande, que aquece uma cavidade muito maior. O jogo vira quando a quantidade é grande e exigiria várias levas no cesto: aí o forno — ou a air fryer forno de 11/12 litros cheia de uma vez — pode compensar. Multiplique os kWh pela tarifa da sua conta de luz para saber o valor em reais na sua cidade.
+
 ## Tabela Comparativa Rápida (Bate-Olho)
 
 | Faixa de Preço* | Modelo | Formato | Capacidade | Destaque Principal | Ideal Para |
@@ -259,8 +287,28 @@ Não necessariamente. Capacidade total, volume útil e volume interno de forno s
 ### Air fryer pode ligar em extensão ou benjamim?
 Não é o recomendado. Com potência entre 1.400 W e 2.000 W, ela pede tomada direta, sem benjamim nem extensão fina. Se a cozinha só tem tomada fraca, resolva isso antes de comprar.
 
+### Air fryer gasta muita energia? Quanto consome por mês?
+A potência é alta (1.400 W a 2.450 W neste guia), mas o uso é curto: um modelo de 1.500 W ligado por 20 minutos consome no máximo cerca de 0,5 kWh, e 30 minutos por dia dão até 22,5 kWh no mês — na prática menos, porque a resistência liga e desliga para manter a temperatura. Para porção pequena, costuma gastar menos que o forno elétrico grande.
+
+### Qual air fryer comprar para 2 pessoas?
+Cesto de 4 a 4,5 litros resolve bem para casal: neste guia, Elgin Quad Fry 4,2 L, Mondial AFN-40-BI 4 L e Midea Widemax 4,5 L. Se vocês fazem marmita, recebem visita com frequência ou querem sobra para o dia seguinte, vale subir para 6,2/6,5 litros.
+
+### Qual air fryer comprar para 4 pessoas?
+Prefira cesto de 6,2 a 6,5 litros, como a Britânia BAF65A 6,5 L e as Philips Walita NA130/NA230 de 6,2 L. Com 4 litros, o acompanhamento ou a proteína sai em duas levas — funciona, mas perde a praticidade no uso todo dia.
+
+### Air fryer forno (oven) vale a pena?
+Vale para quem assa com frequência — frango, pizza, bolo — e quer um forno pequeno e rápido para o dia a dia, como a Britânia Oven 11 L e a Mondial Oven 12 L deste guia. Em troca, ocupa mais bancada, tem mais peças para lavar e os 11/12 litros são o volume interno total, não 11/12 litros de comida. Para batata, nuggets e salgados do dia a dia, o cesto continua mais prático e fácil de limpar.
+
+### Qual a melhor marca de air fryer: Mondial, Philips Walita, Britânia, Midea ou Elgin?
+Depende do que você prioriza. Philips Walita é a escolha de quem quer comprar uma vez e usar por anos (a NA130 tem 2 anos de garantia). Mondial tem o cesto quadrado clássico, o maior cesto tradicional da lista (8 L) e assistência fácil no Brasil. Britânia entrega visor e painel digital pelo menor preço. Midea aposta no cesto largo para camada única, e Elgin é a porta de entrada mais barata. Em qualquer marca, confira voltagem e volume útil antes de fechar.
+
 > 🤖 **Cozinha pronta, casa limpa?** Veja também nosso [guia de robô aspirador](/blog/qual-robo-aspirador-comprar-top-10/).
 
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr)**.
 >
 > *Transparência: alguns links deste guia são de afiliado. Se você comprar por eles, a Vitrine de Ofertas BR pode receber uma pequena comissão, sem custo a mais para você. Preços, disponibilidade de estoque, voltagem e condições de parcelamento podem mudar a qualquer momento conforme a loja. Confira sempre no link antes de comprar.*
+
+## Leia também no blog
+
+- [Qual robô aspirador comprar? Top 10](/blog/qual-robo-aspirador-comprar-top-10/)
+- [Qual ventilador ou climatizador comprar? Top 10](/blog/qual-ventilador-ou-climatizador-comprar-top-10/)

@@ -14,6 +14,19 @@ Neste guia direto ao ponto, você vai entender por que o Inverter gasta bem meno
 
 ---
 
+## Ar-condicionado inverter economiza quanto na conta de luz?
+
+**Resposta direta: economiza de verdade, mas o tamanho da economia depende de quantas horas por dia você usa e de acertar os BTUs.** Em vez de ligar e desligar o compressor no "tudo ou nada", o inverter reduz a rotação só para manter a temperatura — e é aí que mora a economia, que nos modelos atuais costuma ficar entre **40% e 70% de consumo a menos** que um aparelho antigo sem inverter, principalmente com gás **R-32** e selo Procel Classe A. Quem liga só meia hora por dia sente pouco; quem dorme a noite inteira com ele ligado é quem vê a diferença na fatura.
+
+| Seu uso | Inverter vale a pena? | Por quê |
+| :--- | :--- | :--- |
+| Dormir a noite inteira (6 a 8 horas) | **Sim, é o caso ideal** | O compressor passa a madrugada em rotação baixa, sem os picos de partida do modelo comum |
+| Home office o dia todo | **Sim** | Uso longo e contínuo é onde a economia mensal aparece |
+| 3 a 4 horas por dia | **Sim** | Já passa tempo suficiente em rotação reduzida para compensar |
+| Só 30 minutos a 1 hora, de vez em quando | **Tanto faz** | O retorno financeiro demora; escolha pelo silêncio e pela temperatura estável, não pela conta de luz |
+
+**E quantos BTUs por metro quadrado?** A regra prática usada no Brasil é **600 BTUs por m²** em ambiente sem sol direto e **800 BTUs por m²** quando o cômodo pega sol forte da tarde, somando cerca de 600 BTUs por pessoa além da primeira e por eletrônico que esquenta (TV, computador). Exemplo: quarto de 12 m², casal e uma TV, sem sol da tarde = 12 × 600 + 600 + 600 = 8.400 BTUs, ou seja, aparelho de **9.000 BTUs**. O mesmo quarto pegando sol da tarde vai para 10.800 BTUs na conta — aí o certo é **12.000 BTUs**. Aparelho fraco demais trabalha sempre no limite e anula a economia do inverter; na dúvida entre duas potências, arredonde para cima.
+
 ## Como o Ar-Condicionado Inverter Funciona na Prática?
 
 Para entender a economia, basta comparar os dois motores (compressores):
@@ -226,6 +239,15 @@ O R-32 é o fluido mais atual: tem menor potencial de aquecimento global e boa e
 ### Todo ar-condicionado inverter tem Wi-Fi?
 Não. Linhas como Daikin EcoSwing Smart, LG Dual Inverter Voice, Midea AI Ecomaster e TCL T-Pro 2.0 já trazem Wi-Fi integrado com app e comandos de voz. Já na Fujitsu Airstage e na Philco Eco Inverter, o Wi-Fi costuma ser módulo ou kit opcional vendido à parte. Confira a versão exata do anúncio antes de fechar.
 
+### Quantos BTUs por metro quadrado eu calculo?
+A regra prática é 600 BTUs por m² sem sol direto e 800 BTUs por m² com sol forte da tarde, mais cerca de 600 BTUs por pessoa além da primeira e por eletrônico ligado que esquenta. Depois arredonde para a potência comercial acima do resultado: 9.000, 12.000, 18.000 ou 24.000 BTUs. É uma estimativa para quarto e sala residencial — pé-direito muito alto, janela enorme ou telhado sem laje pedem avaliação de um técnico.
+
+### 9.000 ou 12.000 BTUs para o quarto?
+Depende do tamanho e do sol. Quarto de até uns 12 m² sem sol da tarde costuma se resolver com 9.000 BTUs. Se o quarto tem de 13 m² a 15 m², pega sol da tarde ou tem TV/computador ligado junto, vá de 12.000 BTUs. Comprar o menor para economizar na loja sai caro depois: ele nunca desliga o compressor da rotação máxima e a economia do inverter some.
+
+### Ar-condicionado inverter ou convencional: qual vale mais a pena?
+Para uso diário de várias horas, o inverter: gasta menos energia, faz menos barulho de madrugada e mantém a temperatura estável, sem aquele liga-desliga do modelo convencional (On/Off). O convencional só faz sentido se o uso for raro e curto — e mesmo assim, confira se a diferença de preço na loja compensa, porque hoje ela costuma ser pequena frente aos anos de uso do aparelho.
+
 ### E se eu ainda não posso instalar ar-condicionado?
 Se você mora de aluguel ou ainda não pode fazer a instalação, um ventilador forte ou um climatizador pode quebrar o galho no verão — sabendo que climatizador refresca e umidifica, mas não gela igual ar-condicionado. Veja nosso [guia de ventilador e climatizador](/blog/qual-ventilador-ou-climatizador-comprar-top-10/) aqui do blog para escolher sem cair nessa confusão.
 
@@ -233,3 +255,7 @@ Se você mora de aluguel ou ainda não pode fazer a instalação, um ventilador 
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr/arcondicionado)**.
 >
 > *Aviso: Preços, disponibilidade de estoque e condições de parcelamento podem mudar a qualquer momento conforme a loja.*
+
+## Leia também no blog
+
+- [Qual ventilador ou climatizador comprar? Top 10](/blog/qual-ventilador-ou-climatizador-comprar-top-10/)

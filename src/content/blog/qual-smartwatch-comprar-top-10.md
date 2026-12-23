@@ -20,6 +20,22 @@ Para resolver isso, montamos este **Top 10 por faixa de preço**, do relógio ba
 
 > 💡 **Quer ir direto para as ofertas do dia?** Acesse nossa vitrine atualizada: [**Ver Vitrine de Ofertas BR →**](https://beacons.ai/vitrinedeofertasbr/ofertas)
 
+---
+
+## Smartwatch faz ligação sem celular?
+
+**Resposta direta: só se for a versão LTE/Cellular, com eSIM ativado num plano da operadora.** Smartwatch comum, só com Bluetooth, até atende e faz ligação pelo pulso — mas quem faz a ligação de verdade é o celular pareado, que precisa estar por perto. Afastou do telefone, acabou a ligação, a notificação e a mensagem nova. O que continua funcionando sozinho é o que já está no relógio: treino, batimentos, sono e, nos modelos com GPS próprio, a rota da corrida.
+
+Nesta lista, só dois modelos têm versão que liga sem o celular — e é justamente aí que muita gente compra errado, porque a versão Bluetooth e a LTE/Cellular têm o mesmo nome na caixa:
+
+| O que está escrito no anúncio | Liga sem o celular? | O que conferir |
+| :--- | :--- | :--- |
+| **Bluetooth** (a maioria desta lista: Redmi, Amazfit, Huawei, Motorola) | **Não** — só com o celular por perto | Se tem microfone e alto-falante para atender no pulso |
+| **Galaxy Watch8 LTE** | **Sim**, com eSIM ativado | Plano da operadora compatível e se a oferta é mesmo a versão LTE, não a Bluetooth |
+| **Apple Watch SE 3 GPS + Cellular** | **Sim**, com eSIM ativado | Plano da operadora e se a oferta é GPS + Cellular, não só GPS |
+
+Detalhe que pega no bolso: a versão LTE/Cellular costuma custar mais que a Bluetooth e o eSIM do relógio normalmente entra como linha adicional no plano da operadora — ou seja, pode ter custo mensal a mais. Se você só quer atender ligação sem tirar o celular do bolso ou da mochila, um modelo Bluetooth com microfone e alto-falante resolve gastando bem menos. Se a ideia é correr, pedalar ou sair sem o telefone e continuar recebendo ligação, aí sim procure **LTE** (Android) ou **GPS + Cellular** (iPhone) escrito no anúncio.
+
 ## Tabela Comparativa Rápida (Bate-Olho)
 
 | Faixa de Preço* | Modelo | Tela | GPS | Bateria Anunciada | Funciona Com | Ideal Para |
@@ -268,9 +284,22 @@ Não. Apple Watch só funciona com iPhone, e o Galaxy Watch atual só com Androi
 ### Smartwatch mede pressão e glicose de verdade?
 Em relógio baratinho sem marca, essas medições costumam ser estimativa sem valor médico. Batimentos, sono, passos e SpO2 de tendência são úteis no dia a dia, mas nenhum smartwatch substitui exame ou avaliação médica.
 
+### Smartwatch faz ligação sem celular?
+Só a versão LTE (Galaxy Watch) ou GPS + Cellular (Apple Watch), com eSIM ativado num plano da operadora. Modelo só Bluetooth atende e faz ligação pelo pulso apenas com o celular pareado por perto. Nesta lista, confira a versão no anúncio do Galaxy Watch8 e do Apple Watch SE 3 antes de fechar — Bluetooth e LTE/Cellular têm o mesmo nome.
+
+### Qual smartwatch barato vale a pena comprar?
+Para o básico bem feito — notificações, treino, sono e batimentos — o Redmi Watch 6 Active, na faixa de até R$ 350 deste guia. Se você corre ou pedala e quer registrar a rota sem levar o celular, o Redmi Watch 6 Lite, até R$ 450, já traz GPS próprio e resistência 5 ATM para piscina. Preço de referência de dezembro de 2026: confira o valor atual no link.
+
+### Smartwatch pode tomar banho e nadar?
+Depende da certificação. IP68 é para chuva e respingo, não é modelo para nadar. Para piscina, procure 5 ATM ou resistência declarada para natação, como a maioria dos modelos desta lista. Mesmo assim, evite banho quente e sauna com o relógio: calor e vapor atacam a vedação, e nenhum smartwatch é "à prova d'água" para sempre.
+
 > 📺 **Casa conectada?** Veja também nosso [guia para transformar TV antiga em Smart](/blog/guia_como_transformar_tv_antiga_em_smart/).
 
 > 🛍️ **Não encontrou o que procurava?** Explore todas as ofertas selecionadas do dia na nossa **[Vitrine Oficial de Ofertas BR](https://beacons.ai/vitrinedeofertasbr)**.
 >
 > *Transparência: alguns links deste guia são de afiliado. Se você comprar por eles, a Vitrine de Ofertas BR pode receber uma pequena comissão, sem custo a mais para você. Preços, estoque, versão (Bluetooth/LTE, GPS/Cellular), tamanho da caixa e condições de parcelamento podem mudar a qualquer momento conforme a loja. Confira sempre no link antes de comprar. Medições de saúde de smartwatch são estimativas de bem-estar e não substituem avaliação médica.*
 
+## Leia também no blog
+
+- [Qual suplemento comprar? Whey e creatina](/blog/qual-whey-e-creatina-comprar-top-10/)
+- [Top 10 fones Bluetooth](/blog/top_10_fones_bluetooth_guia_completo_para_n_o_jogar_dinheiro_fora/)
