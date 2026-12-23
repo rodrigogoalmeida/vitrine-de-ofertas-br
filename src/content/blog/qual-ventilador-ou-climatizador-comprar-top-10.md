@@ -36,11 +36,15 @@ Neste guia, montamos um **Top 10 por faixa de preço e formato** — mesa, colun
 *\*Preços conferidos nos anúncios linkados em 21/12/2026 (Pix quando indicado; outros métodos podem custar mais). Ventilador e climatizador mudam de preço toda semana no verão: confira o valor, a voltagem e o parcelamento no link antes de fechar.*
 
 <section class="comparador-vitrine" aria-label="Comparador de ventiladores e climatizadores">
-  <h3>Compare até 4 modelos lado a lado</h3>
-  <p>Marque os modelos que você está em dúvida e compare ficha técnica, preço de referência e onde comprar. Consumo estimado usando 8 horas por dia, 30 dias no mês. Preços conferidos em 21/12/2026; confira valor, cor e voltagem atuais no link.</p>
-  <div class="comparador-opcoes"></div>
-  <p class="comparador-aviso" aria-live="polite"></p>
-  <div class="comparador-resultado"></div>
+  <h3>Em dúvida entre dois ou três modelos?</h3>
+  <p>Use nosso comparador: marque até 4 modelos e veja ficha técnica, preço de referência e onde comprar, lado a lado.</p>
+  <button type="button" class="comparador-abrir" aria-expanded="false">Comparar modelos</button>
+  <div class="comparador-corpo" hidden>
+    <p>Marque os modelos que você está em dúvida. Consumo estimado usando 8 horas por dia, 30 dias no mês. Preços conferidos em 21/12/2026; confira valor, cor e voltagem atuais no link.</p>
+    <div class="comparador-opcoes"></div>
+    <p class="comparador-aviso" aria-live="polite"></p>
+    <div class="comparador-resultado"></div>
+  </div>
 </section>
 <style>
 .comparador-vitrine{border:1px solid #e5e0d5;border-radius:16px;padding:18px;margin:24px 0;background:#fffaf0;color:#222}
@@ -49,7 +53,7 @@ Neste guia, montamos um **Top 10 por faixa de preço e formato** — mesa, colun
 .comparador-resultado{overflow-x:auto}.comparador-resultado table{border-collapse:collapse;min-width:560px;width:100%;background:#fff}
 .comparador-resultado th,.comparador-resultado td{border:1px solid #e5e0d5;padding:10px;text-align:left;vertical-align:top}
 .comparador-resultado a{display:inline-block;background:#ff7a00;color:#fff!important;padding:9px 12px;border-radius:999px;text-decoration:none;font-weight:700}
-.comparador-aviso{font-weight:700;color:#b45309;min-height:1.2em}
+.comparador-aviso{font-weight:700;color:#b45309;min-height:1.2em}.comparador-abrir{background:#ff7a00;color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer;font-size:1rem}.comparador-corpo{margin-top:14px}
 </style>
 <script>
 (() => {
@@ -69,7 +73,7 @@ Neste guia, montamos um **Top 10 por faixa de preço e formato** — mesa, colun
     const opcoes=raiz.querySelector('.comparador-opcoes'), aviso=raiz.querySelector('.comparador-aviso'), resultado=raiz.querySelector('.comparador-resultado');
     produtos.forEach((p,i)=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" value="${i}"> <span><strong>${p.nome}</strong><br>${p.tipo} · ${p.preco}</span>`;opcoes.appendChild(l);});
     const render=()=>{const m=[...opcoes.querySelectorAll('input:checked')];if(m.length>4){m[m.length-1].checked=false;aviso.textContent='Você pode comparar até 4 modelos. Desmarque um para trocar.';return;}aviso.textContent=m.length?`${m.length} de 4 modelos selecionados.`:'Marque pelo menos 2 modelos para comparar.';if(m.length<2){resultado.innerHTML='';return;}const sel=m.map(c=>produtos[Number(c.value)]);const linha=(t,c)=>`<tr><th>${t}</th>${sel.map(p=>`<td>${p[c]}</td>`).join('')}</tr>`;resultado.innerHTML=`<table><thead><tr><th>Ficha técnica</th>${sel.map(p=>`<th>${p.nome}</th>`).join('')}</tr></thead><tbody>${linha('Preço de referência','preco')}${linha('Tipo','tipo')}${linha('Tamanho','tamanho')}${linha('Potência','potencia')}${linha('Consumo estimado','consumo')}${linha('Eficiência / destaque','eficiencia')}${linha('Voltagem','voltagem')}${linha('Cor','cor')}${linha('Onde comprar','loja')}<tr><th>Comprar</th>${sel.map(p=>`<td><a href="${p.link}" target="_blank" rel="nofollow sponsored noopener">Ver preço</a></td>`).join('')}</tr></tbody></table>`;};
-    opcoes.addEventListener('change',render);render();
+    const botao=raiz.querySelector('.comparador-abrir'), corpo=raiz.querySelector('.comparador-corpo');botao.addEventListener('click',()=>{const abrir=corpo.hidden;corpo.hidden=!abrir;botao.setAttribute('aria-expanded',String(abrir));botao.textContent=abrir?'Fechar comparador':'Comparar modelos';});opcoes.addEventListener('change',render);render();
   });
 })();
 </script>
