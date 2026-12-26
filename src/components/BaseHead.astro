@@ -25,6 +25,17 @@ const { title, description, image = FallbackImage } = Astro.props;
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <meta name="google-site-verification" content="qb7rp287Iq0RyzY4xfDDGyUQJtvj2YfVFrBpcI_c2XQ" />
+
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YKB965WVG9" is:inline></script>
+<script is:inline>
+	window.dataLayer = window.dataLayer || [];
+	function gtag() {
+		dataLayer.push(arguments);
+	}
+	gtag('js', new Date());
+	gtag('config', 'G-YKB965WVG9');
+</script>
 <link rel="icon" href="/favicon.ico?v=4" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=4" />
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=4" />
