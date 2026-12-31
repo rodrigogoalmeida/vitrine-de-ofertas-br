@@ -118,19 +118,23 @@ A inverse tem um argumento que só quem usa entende: o que você pega 20 vezes p
 
 ## 🟢 Entrada e Família Pequena: Onde a Maioria Começa
 
-### 1. Geladeira Compacta de Entrada — O Menor Degrau da Escada
+### 1. Midea MD-RT411FGF012 — O Menor Degrau da Escada
 
-A porta de entrada da lista é uma **geladeira compacta do TikTok Shop** — o modelo exato, a capacidade, o tipo de degelo e a voltagem você confere no link, porque nessa faixa o anúncio muda rápido. Para quem mora sozinho, casal começando ou casa de praia, uma compacta gela o essencial gastando pouco para comprar e pouco para manter.
+![Geladeira Midea Cycle Defrost 294L branca MD-RT411FGF012](/images/qual-geladeira-comprar-top-10/midea-md-rt411fgf012.jpg)
+
+A porta de entrada da lista é a **Midea MD-RT411FGF012**, duplex cycle defrost de **294 L** na cor branca, 220V, do TikTok Shop. Para quem mora sozinho, casal começando ou casa de praia, ela gela o essencial gastando pouco para comprar e pouco para manter.
 
 - **Pontos fortes:** Preço de entrada e tamanho que cabe em qualquer cozinha.
-- **Ponto de atenção:** Confira modelo, litragem, degelo (frost free ou manual) e voltagem no anúncio antes de fechar — e o congelador pequeno não cabe compra do mês de carne.
+- **Ponto de atenção:** É cycle defrost, não frost free: forma gelo no congelador e pede degelo manual de tempos em tempos. Confira a voltagem (220V) e o frete no anúncio — e o congelador não cabe compra do mês de carne.
 - **Para quem é:** Primeira geladeira, kitnet, casa de veraneio e orçamento mínimo.
 
-**Preço:** conferir no link, com a voltagem certa para a sua casa.
+**Preço no anúncio linkado:** R$ 2.386,73 em 12x de R$ 198,89 sem juros, mais frete (R$ 233,87 no anúncio conferido). Confira o valor atual no link.
 
-👉 [**Ver preço da geladeira compacta de entrada**](https://vt.tiktok.com/ZS9mukfuuUtAN-XnQ1f/)
+👉 [**Ver preço da Midea MD-RT411FGF012**](https://vt.tiktok.com/ZS9mukfuuUtAN-XnQ1f/)
 
 ### 2. Consul CRM44 — A Primeira Frost Free da Família
+
+![Geladeira Consul CRM44 frost free 377L branca](/images/qual-geladeira-comprar-top-10/consul-crm44.jpg)
 
 A **CRM44** é o degrau onde a família pequena aposenta a bacia do degelo: duplex frost free de **377 L** na cor branca, freezer em cima e a rede de assistência da Consul/Brastemp pelo Brasil inteiro.
 
@@ -143,6 +147,8 @@ A **CRM44** é o degrau onde a família pequena aposenta a bacia do degelo: dupl
 👉 [**Ver preço da Consul CRM44**](https://meli.la/1Ao57j4)
 
 ### 3. Brastemp BRM44H — O Clássico Duplex de 375 L
+
+![Geladeira Brastemp BRM44H frost free duplex 375L branca](/images/qual-geladeira-comprar-top-10/brastemp-brm44h.jpg)
 
 A **BRM44H** é a duplex frost free clássica da Brastemp: **375 L**, cor branca, freezer em cima. Atenção ao nome: apesar de a linha BRM ser famosa, **esta versão é duplex, não inverse** — confira sempre o sufixo completo do modelo no anúncio.
 
@@ -160,6 +166,8 @@ A **BRM44H** é a duplex frost free clássica da Brastemp: **375 L**, cor branca
 
 ### 4. Samsung RT42 Evolution — Silêncio, Economia e SmartThings
 
+![Geladeira Samsung RT42 Evolution SmartThings 415L inox](/images/qual-geladeira-comprar-top-10/samsung-rt42.jpg)
+
 A **RT42 Evolution** é a duplex para quem fez as contas da conta de luz: **415 L**, frost free, compressor inverter, conectividade **SmartThings**, acabamento inox e **bivolt** — um degrau de espaço acima das duplex de entrada, já com tecnologia de linha superior.
 
 - **Pontos fortes:** Economia do inverter, silêncio, bivolt e 415 L de verdade para a família.
@@ -171,6 +179,8 @@ A **RT42 Evolution** é a duplex para quem fez as contas da conta de luz: **415 
 👉 [**Ver preço da Samsung RT42 Evolution**](https://link.amazon/B053l0eCB)
 
 ### 5. Panasonic BB64PV — 475 L com Compressor Inverter
+
+![Geladeira Panasonic BB64PV frost free inverter 475L aço escovado](/images/qual-geladeira-comprar-top-10/panasonic-bb64pv.jpg)
 
 A **BB64PV** sobe o degrau do espaço: **475 L**, frost free, compressor **inverter** e **bivolt**, com a organização interna caprichada que é assinatura da Panasonic. É a maior capacidade da lista antes de entrar no território french door/multidoor.
 
@@ -184,6 +194,8 @@ A **BB64PV** sobe o degrau do espaço: **475 L**, frost free, compressor **inver
 
 ### 6. LG Inverse 451 L — A Inverse que Aposenta o Agachamento 🏆
 
+![Geladeira LG Inverse frost free 451L inox](/images/qual-geladeira-comprar-top-10/lg-inverse-451l.jpg)
+
 Se este guia tivesse que indicar uma geladeira só para a família brasileira típica, seria esta **inverse frost free de 451 L da LG**: geladeira em cima na altura dos olhos, freezer gaveta embaixo, **DoorCooling+**, **Linear Cooling**, **Multi Air Flow**, Wi-Fi com ThinQ e compressor **Smart Inverter**. É o formato que muda o uso diário de verdade — e o acabamento Inox Look combina com cozinha planejada sem ir para o preço da side by side.
 
 - **Pontos fortes:** Ergonomia da inverse, economia do Smart Inverter, recursos de resfriamento e visual.
@@ -195,6 +207,8 @@ Se este guia tivesse que indicar uma geladeira só para a família brasileira t�
 👉 [**Ver preço da LG Inverse 451 L**](https://link.amazon/B023FA7Xg)
 
 ### 7. Brastemp BRO78AE — French Door da Compra do Mês
+
+![Geladeira Brastemp BRO78AE French Door 486L black inox](/images/qual-geladeira-comprar-top-10/brastemp-bro78ae.jpg)
 
 A **BRO78AE** é onde a geladeira vira despensa fria da família grande: **french door de 3 portas, 486 L**, acabamento Black Inox, **bivolt**, prateleiras largas para travessa e freezer gaveta embaixo. Compra do mês inteira sem tetris — com a assistência Brastemp por trás.
 
@@ -208,6 +222,8 @@ A **BRO78AE** é onde a geladeira vira despensa fria da família grande: **frenc
 
 ### 8. Electrolux IM8B — Multidoor de 590 L com AutoSense
 
+![Geladeira Electrolux IM8B Multidoor 590L black inox](/images/qual-geladeira-comprar-top-10/electrolux-im8b.jpg)
+
 A **IM8B** é a multidoor da Electrolux para quem organiza por compartimento: **590 L**, frost free, compressor **inverter** com tecnologia **AutoSense**, acabamento Black Inox Look. Cada abertura mexe só numa porta ou gaveta, o que ajuda na organização e na temperatura do resto.
 
 - **Pontos fortes:** Organização por portas, visual premium e quase 600 L de capacidade.
@@ -220,6 +236,8 @@ A **IM8B** é a multidoor da Electrolux para quem organiza por compartimento: **
 
 ### 9. Samsung RS60 — Side by Side de 628 L
 
+![Geladeira Samsung RS60 Side by Side 628L inox](/images/qual-geladeira-comprar-top-10/samsung-rs60.jpg)
+
 A **RS60** é o formato dos filmes em tamanho máximo: **side by side de 628 L** — a maior capacidade deste guia — com compressor **inverter** e portas verticais lado a lado. Presença de cozinha planejada e espaço para a família inteira.
 
 - **Pontos fortes:** Maior litragem da lista, organização vertical e economia do inverter.
@@ -231,6 +249,8 @@ A **RS60** é o formato dos filmes em tamanho máximo: **side by side de 628 L**
 👉 [**Ver preço da Samsung RS60**](https://meli.la/231fJVN)
 
 ### 10. Electrolux IM9CS Expert — O Sonho de Consumo de 617 L 👑
+
+![Geladeira Electrolux IM9CS Expert 617L inox 4 portas](/images/qual-geladeira-comprar-top-10/electrolux-im9cs.jpg)
 
 Fechando a lista, o topo: a **Electrolux IM9CS Expert**, frost free **inverter de 617 L**, **4 portas**, **Wi-Fi**, acabamento inox. É a geladeira que vira móvel de luxo da cozinha — compartimentos separados para cada tipo de alimento, conectividade e presença que nenhuma duplex entrega.
 
